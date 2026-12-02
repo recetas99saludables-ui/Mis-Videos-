@@ -125,6 +125,8 @@ const LINEAS = [['México','Línea de la Vida: 800 911 2000'],['Argentina','135 
 const CRISIS = ['suicid','quitarme la vida','quiero morir','quiero morirme','no quiero vivir','matarme','acabar con mi vida','hacerme dano','no vale la pena vivir','terminar con mi vida','me quiero matar'];
 const RAPIDAS = ['duelo','ansiedad','soledad','pareja','desanimo','miedo'];
 const v = document.getElementById('v');
+// versión web: archivos al lado; versión de un solo archivo: datos e imágenes incrustados
+const SRC = window.__IMGS ? (p => window.__IMGS[p] || p) : (p => p);
 let D = null, byId = {};
 const nz = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
 const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x !== undefined) n.textContent = x; return n; };
@@ -227,7 +229,7 @@ function emocion(e){
   cb.addEventListener('change', () => store.set('paso-' + e.i, cb.checked ? '1' : '0'));
   const sd = el('div'); sd.append(el('b', '', 'Un paso para hoy (márcalo cuando lo hagas)'), document.createTextNode(e.paso));
   st.append(cb, sd); m.appendChild(st);
-  const tk = el('div', 'take'), im = el('img'); im.src = 'regalos/fondos/' + e.img; im.alt = 'Fondo de pantalla con ' + e.llevar.r; im.loading = 'lazy';
+  const tk = el('div', 'take'), im = el('img'); im.src = SRC('regalos/fondos/' + e.img); im.alt = 'Fondo de pantalla con ' + e.llevar.r; im.loading = 'lazy';
   const td = el('div'); td.append(el('b', 'hint', 'El versículo para llevar contigo'), el('q', '', e.llevar.t), el('p', 'where', e.llevar.r), el('p', 'hint', 'Mantén presionada la imagen para guardarla como fondo de tu celular. La tarjeta para compartir está en Tus regalos.'));
   tk.append(im, td); m.appendChild(tk);
   const nx = el('div', 'next'); nx.appendChild(el('p', 'k', 'Quiero estudiar más'));
@@ -260,9 +262,9 @@ const vistas = {
   }),
   regalos: () => pagina('Tus regalos', 'Un versículo para cada estado del corazón. Mantén presionada una imagen para guardarla.', m => {
     m.appendChild(el('h2', '', 'Fondos para el celular'));
-    const g = el('div', 'gal'); D.estados.forEach(e => { const x = a('#e-' + e.i), im = el('img'); im.src = 'regalos/fondos/' + e.img; im.alt = e.llevar.r; im.loading = 'lazy'; x.append(im, e.t); g.appendChild(x); }); m.appendChild(g);
+    const g = el('div', 'gal'); D.estados.forEach(e => { const x = a('#e-' + e.i), im = el('img'); im.src = SRC('regalos/fondos/' + e.img); im.alt = e.llevar.r; im.loading = 'lazy'; x.append(im, e.t); g.appendChild(x); }); m.appendChild(g);
     m.appendChild(el('h2', '', 'Tarjetas para compartir'));
-    const g2 = el('div', 'gal'); D.estados.forEach(e => { const x = a('#e-' + e.i), im = el('img'); im.src = 'regalos/tarjetas/' + e.img; im.alt = e.llevar.r; im.loading = 'lazy'; x.append(im, e.t); g2.appendChild(x); }); m.appendChild(g2);
+    const g2 = el('div', 'gal'); D.estados.forEach(e => { const x = a('#e-' + e.i), im = el('img'); im.src = SRC('regalos/tarjetas/' + e.img); im.alt = e.llevar.r; im.loading = 'lazy'; x.append(im, e.t); g2.appendChild(x); }); m.appendChild(g2);
   }),
   biblia: () => pagina('La Biblia en 5 minutos', 'Los 66 libros, uno por uno: de qué trata, su mensaje central y por dónde empezar.', m => {
     const f = el('div', 'fichas');
@@ -303,7 +305,7 @@ function render(){
   if (objetivo) objetivo.scrollIntoView(); else window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', render);
-fetch('libro.json').then(r => r.json()).then(j => { D = j; D.estados.forEach(e => byId[e.i] = e); render(); })
+(window.__DATOS ? Promise.resolve(window.__DATOS) : fetch('libro.json').then(r => r.json())).then(j => { D = j; D.estados.forEach(e => byId[e.i] = e); render(); })
   .catch(() => { v.replaceChildren(wrap(el('p', '', 'No se pudo abrir el libro. Revisa tu conexión y vuelve a cargar la página.'))); });
 }
 </script>
