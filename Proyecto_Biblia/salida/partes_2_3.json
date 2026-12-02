@@ -1,0 +1,433 @@
+{
+ "intro": "Los 66 libros de la Biblia, uno por uno: de qué trata, su mensaje central y por dónde empezar. Antiguo Testamento: de Génesis a Malaquías. Nuevo Testamento: de Mateo a Apocalipsis.",
+ "fichas": [
+  {
+   "libro": "Génesis",
+   "trata": "Los orígenes del mundo, de la humanidad y de Israel: Adán y Eva, Noé, Abraham, Jacob y José.",
+   "mensaje": "Dios elige acompañar a personas imperfectas.",
+   "empezar": "Caps. 1 a 3 y la historia de José (37 a 50)."
+  },
+  {
+   "libro": "Éxodo",
+   "trata": "La liberación de Israel de la esclavitud en Egipto y la ley recibida en el Sinaí.",
+   "mensaje": "Dios libera y hace un pacto con su pueblo.",
+   "empezar": "Caps. 1 a 3, 12, 14 y 20."
+  },
+  {
+   "libro": "Levítico",
+   "trata": "Leyes sobre el culto, la pureza y la vida santa del pueblo.",
+   "mensaje": "Dios quiere un pueblo que viva de modo distinto.",
+   "empezar": "Cap. 19."
+  },
+  {
+   "libro": "Números",
+   "trata": "Los 40 años de Israel en el desierto, con censos, quejas y tropiezos.",
+   "mensaje": "Dios sostiene al pueblo aun cuando duda.",
+   "empezar": "Caps. 13 y 14, y 6:22-27.  41 Volver al índice"
+  },
+  {
+   "libro": "Deuteronomio",
+   "trata": "Los discursos de despedida de Moisés antes de entrar en la tierra prometida.",
+   "mensaje": "Elegir la vida y obedecer con amor.",
+   "empezar": "Caps. 6 y 30."
+  },
+  {
+   "libro": "Josué",
+   "trata": "La entrada y el reparto de la tierra prometida.",
+   "mensaje": "Dios cumple lo que promete.",
+   "empezar": "Caps. 1, 3 y 4, y 24."
+  },
+  {
+   "libro": "Jueces",
+   "trata": "Ciclos de olvido de Dios, opresión y rescate.",
+   "mensaje": "Sin rumbo, el pueblo se desvía una y otra vez.",
+   "empezar": "Gedeón (6 y 7) y Sansón (13 a 16)."
+  },
+  {
+   "libro": "Rut",
+   "trata": "La historia de una mujer extranjera leal a su suegra, Noemí.",
+   "mensaje": "La lealtad y la bondad cambian destinos.",
+   "empezar": "Léelo completo: son 4 capítulos."
+  },
+  {
+   "libro": "1 Samuel",
+   "trata": "Samuel, el rey Saúl y el joven David.",
+   "mensaje": "Dios mira el corazón.",
+   "empezar": "Caps. 1, 16 y 17."
+  },
+  {
+   "libro": "2 Samuel",
+   "trata": "El reinado de David, con sus aciertos y su caída.",
+   "mensaje": "Aun los grandes fallan, y Dios sigue obrando.",
+   "empezar": "Caps. 7, 11 y 12.  42 Volver al índice"
+  },
+  {
+   "libro": "1 Reyes",
+   "trata": "Salomón, el templo y la división del reino; el profeta Elías.",
+   "mensaje": "La fidelidad sostiene a un pueblo.",
+   "empezar": "Caps. 3, 18 y 19."
+  },
+  {
+   "libro": "2 Reyes",
+   "trata": "La caída de Israel y de Judá, y los profetas Eliseo y otros.",
+   "mensaje": "Olvidar a Dios tiene consecuencias, pero queda esperanza.",
+   "empezar": "Caps. 2, 5 y 22."
+  },
+  {
+   "libro": "1 Crónicas",
+   "trata": "Genealogías y el reinado de David visto desde el culto.",
+   "mensaje": "Recordar de dónde vienes.",
+   "empezar": "Caps. 16 y 29."
+  },
+  {
+   "libro": "2 Crónicas",
+   "trata": "Salomón, el templo y los reyes de Judá.",
+   "mensaje": "Volver a Dios abre la puerta.",
+   "empezar": "7:14 y cap. 20."
+  },
+  {
+   "libro": "Esdras",
+   "trata": "El regreso del exilio y la reconstrucción del templo.",
+   "mensaje": "Dios restaura lo que parecía perdido.",
+   "empezar": "Caps. 1 y 3."
+  },
+  {
+   "libro": "Nehemías",
+   "trata": "La reconstrucción de las murallas de Jerusalén.",
+   "mensaje": "Orar y trabajar van de la mano.",
+   "empezar": "Caps. 1, 2, 4 y 8.  43 Volver al índice"
+  },
+  {
+   "libro": "Ester",
+   "trata": "Una joven judía en Persia que salva a su pueblo.",
+   "mensaje": "A veces estás donde estás para un momento así.",
+   "empezar": "Léelo completo: son 10 capítulos."
+  },
+  {
+   "libro": "Job",
+   "trata": "Un hombre justo que sufre sin entender por qué.",
+   "mensaje": "No entender el dolor no es perder la fe.",
+   "empezar": "Caps. 1, 2 y 38 a 42."
+  },
+  {
+   "libro": "Salmos",
+   "trata": "150 oraciones y cantos que expresan todas las emociones: alegría, miedo, enojo, duelo y gratitud.",
+   "mensaje": "Puedes hablar con Dios con total honestidad.",
+   "empezar": "Salmos 23, 34, 91, 103 y 139."
+  },
+  {
+   "libro": "Proverbios",
+   "trata": "Consejos breves para la vida diaria sobre palabras, trabajo, amistad y decisiones.",
+   "mensaje": "La sabiduría se practica en lo cotidiano.",
+   "empezar": "Un capítulo por día: tiene 31."
+  },
+  {
+   "libro": "Eclesiastés",
+   "trata": "Reflexión, atribuida tradicionalmente a Salomón, sobre el sentido de la vida y el paso del tiempo.",
+   "mensaje": "Disfrutar lo sencillo y reconocer lo que no controlamos.",
+   "empezar": "Cap. 3."
+  },
+  {
+   "libro": "Cantares",
+   "trata": "Poemas de amor entre dos enamorados.",
+   "mensaje": "El amor es fuerte y merece celebrarse.",
+   "empezar": "Caps. 2 y 8.  44 Volver al índice"
+  },
+  {
+   "libro": "Isaías",
+   "trata": "Un profeta de juicio y de consuelo, con la esperanza de un Mesías.",
+   "mensaje": "Dios consuela y promete restaurar.",
+   "empezar": "Caps. 6, 40 y 53."
+  },
+  {
+   "libro": "Jeremías",
+   "trata": "Un profeta que anuncia la caída de Jerusalén y un nuevo pacto.",
+   "mensaje": "Dios no abandona a su pueblo.",
+   "empezar": "Caps. 1, 29 y 31."
+  },
+  {
+   "libro": "Lamentaciones",
+   "trata": "Poemas de dolor por la destrucción de Jerusalén.",
+   "mensaje": "Se puede llorar con honestidad y aun así esperar.",
+   "empezar": "Cap. 3."
+  },
+  {
+   "libro": "Ezequiel",
+   "trata": "Visiones de un profeta desterrado en Babilonia.",
+   "mensaje": "Dios renueva el corazón y da vida.",
+   "empezar": "Caps. 34, 36 y 37."
+  },
+  {
+   "libro": "Daniel",
+   "trata": "Jóvenes fieles en la corte de Babilonia y visiones del futuro.",
+   "mensaje": "Dios está por encima de los imperios.",
+   "empezar": "Caps. 1, 3 y 6."
+  },
+  {
+   "libro": "Oseas",
+   "trata": "El matrimonio del profeta como imagen del amor de Dios.",
+   "mensaje": "Un amor que no se rinde.",
+   "empezar": "Caps. 1 a 3 y 11.  45 Volver al índice"
+  },
+  {
+   "libro": "Joel",
+   "trata": "Una plaga de langostas y un llamado a volver a Dios.",
+   "mensaje": "Volver con sinceridad.",
+   "empezar": "2:12-13 y 2:28-32."
+  },
+  {
+   "libro": "Amós",
+   "trata": "Un profeta que denuncia la injusticia social.",
+   "mensaje": "Dios ve la injusticia.",
+   "empezar": "5:21-24."
+  },
+  {
+   "libro": "Abdías",
+   "trata": "El libro más corto del Antiguo Testamento: juicio sobre Edom.",
+   "mensaje": "El orgullo termina cayendo.",
+   "empezar": "Léelo completo: es un capítulo."
+  },
+  {
+   "libro": "Jonás",
+   "trata": "Un profeta que huye de su misión y descubre la compasión de Dios.",
+   "mensaje": "La misericordia de Dios es más amplia de lo que esperamos.",
+   "empezar": "Léelo completo: son 4 capítulos."
+  },
+  {
+   "libro": "Miqueas",
+   "trata": "Denuncia de la injusticia y promesa de un gobernante nacido en Belén.",
+   "mensaje": "Lo que Dios pide: justicia, misericordia y humildad.",
+   "empezar": "6:6-8 y 5:2."
+  },
+  {
+   "libro": "Nahúm",
+   "trata": "El anuncio de la caída de Nínive.",
+   "mensaje": "Dios pone límite a la violencia.",
+   "empezar": "Cap. 1.  46 Volver al índice"
+  },
+  {
+   "libro": "Habacuc",
+   "trata": "Un profeta que le reclama a Dios por la injusticia.",
+   "mensaje": "El justo vivirá por su fe.",
+   "empezar": "Léelo completo: son 3 capítulos."
+  },
+  {
+   "libro": "Sofonías",
+   "trata": "Advertencia del día de Jehová y promesa de restauración.",
+   "mensaje": "Dios se alegra con su pueblo.",
+   "empezar": "3:14-17."
+  },
+  {
+   "libro": "Hageo",
+   "trata": "Un llamado a reconstruir el templo.",
+   "mensaje": "Poner a Dios primero.",
+   "empezar": "Caps. 1 y 2."
+  },
+  {
+   "libro": "Zacarías",
+   "trata": "Visiones y promesas para el pueblo que regresó del exilio.",
+   "mensaje": "Un rey que llega humilde.",
+   "empezar": "9:9 y caps. 1 a 4."
+  },
+  {
+   "libro": "Malaquías",
+   "trata": "El último libro del Antiguo Testamento: un llamado a la fidelidad.",
+   "mensaje": "Dios prepara la llegada del Mesías.",
+   "empezar": "Cap. 3."
+  },
+  {
+   "libro": "Mateo",
+   "trata": "La vida y enseñanzas de Jesús, pensadas para un público judío.",
+   "mensaje": "Jesús es el Mesías y el Rey.",
+   "empezar": "Caps. 5 a 7.  47 Volver al índice"
+  },
+  {
+   "libro": "Marcos",
+   "trata": "Un relato rápido y directo de la vida de Jesús.",
+   "mensaje": "Jesús vino a servir.",
+   "empezar": "Caps. 1, 4 y 10."
+  },
+  {
+   "libro": "Lucas",
+   "trata": "La vida de Jesús, con atención especial a los pobres, los marginados y las parábolas.",
+   "mensaje": "Nadie queda fuera del cuidado de Dios.",
+   "empezar": "Caps. 1 y 2, y el 15."
+  },
+  {
+   "libro": "Juan",
+   "trata": "La vida de Jesús contada con grandes encuentros personales.",
+   "mensaje": "Creer en Jesús da vida.",
+   "empezar": "Caps. 1, 3, 11 y 14."
+  },
+  {
+   "libro": "Hechos",
+   "trata": "El nacimiento y crecimiento de la Iglesia después de Jesús.",
+   "mensaje": "El Espíritu Santo impulsa el mensaje.",
+   "empezar": "Caps. 1, 2 y 9."
+  },
+  {
+   "libro": "Romanos",
+   "trata": "Una carta de Pablo sobre la gracia y la fe, el centro del mensaje cristiano.",
+   "mensaje": "El amor de Dios no se gana: se recibe.",
+   "empezar": "Caps. 5 y 8."
+  },
+  {
+   "libro": "1 Corintios",
+   "trata": "Cartas a una iglesia dividida, con consejos prácticos.",
+   "mensaje": "El amor es lo más importante.",
+   "empezar": "Caps. 12, 13 y 15.  48 Volver al índice"
+  },
+  {
+   "libro": "2 Corintios",
+   "trata": "Pablo defiende su ministerio y habla de la debilidad.",
+   "mensaje": "La fuerza de Dios se muestra en la debilidad.",
+   "empezar": "4:7-18 y 12:9."
+  },
+  {
+   "libro": "Gálatas",
+   "trata": "Una carta contra quienes exigen cumplir la ley para ser salvos.",
+   "mensaje": "Somos libres por gracia.",
+   "empezar": "5:1 y 5:22-23."
+  },
+  {
+   "libro": "Efesios",
+   "trata": "La Iglesia como un solo cuerpo, gracia y vida nueva.",
+   "mensaje": "Somos salvos por gracia y llamados a vivir en amor.",
+   "empezar": "Caps. 2 y 6."
+  },
+  {
+   "libro": "Filipenses",
+   "trata": "Una carta breve de Pablo escrita desde la prisión, llena de alegría.",
+   "mensaje": "Hay paz incluso en las dificultades.",
+   "empezar": "Léela completa: son 4 capítulos."
+  },
+  {
+   "libro": "Colosenses",
+   "trata": "La grandeza de Cristo sobre todas las cosas.",
+   "mensaje": "Cristo es suficiente.",
+   "empezar": "1:15-20 y cap. 3."
+  },
+  {
+   "libro": "1 Tesalonicenses",
+   "trata": "Ánimo para una iglesia joven que sufre.",
+   "mensaje": "Esperanza ante la venida de Cristo.",
+   "empezar": "4:13-18 y cap. 5.  49 Volver al índice"
+  },
+  {
+   "libro": "2 Tesalonicenses",
+   "trata": "Aclara dudas sobre la venida de Cristo.",
+   "mensaje": "Seguir firme y trabajando.",
+   "empezar": "Caps. 2 y 3."
+  },
+  {
+   "libro": "1 Timoteo",
+   "trata": "Consejos de Pablo a un joven pastor.",
+   "mensaje": "Cuida tu fe y tu ejemplo.",
+   "empezar": "Caps. 4 y 6."
+  },
+  {
+   "libro": "2 Timoteo",
+   "trata": "Las últimas palabras de Pablo.",
+   "mensaje": "Ser fiel hasta el final.",
+   "empezar": "1:6-7 y 4:7."
+  },
+  {
+   "libro": "Tito",
+   "trata": "Instrucciones para organizar la iglesia en Creta.",
+   "mensaje": "La fe se muestra en buenas obras.",
+   "empezar": "Cap. 2."
+  },
+  {
+   "libro": "Filemón",
+   "trata": "Una carta personal sobre un esclavo que huyó.",
+   "mensaje": "Perdón y trato como hermano.",
+   "empezar": "Léela completa: es un capítulo."
+  },
+  {
+   "libro": "Hebreos",
+   "trata": "Cristo es superior a todo lo anterior.",
+   "mensaje": "Perseverar en la fe.",
+   "empezar": "Caps. 11 y 12.  50 Volver al índice"
+  },
+  {
+   "libro": "Santiago",
+   "trata": "Una carta práctica sobre una fe que se nota.",
+   "mensaje": "La fe sin obras está vacía.",
+   "empezar": "Caps. 1 y 2."
+  },
+  {
+   "libro": "1 Pedro",
+   "trata": "Ánimo a cristianos que sufren.",
+   "mensaje": "Esperanza en medio del sufrimiento.",
+   "empezar": "Caps. 1 y 5."
+  },
+  {
+   "libro": "2 Pedro",
+   "trata": "Advertencia contra los falsos maestros.",
+   "mensaje": "Crecer en conocimiento y en fe.",
+   "empezar": "Cap. 1."
+  },
+  {
+   "libro": "1 Juan",
+   "trata": "Una carta sobre el amor y la certeza de la fe.",
+   "mensaje": "Dios es amor.",
+   "empezar": "Caps. 3 y 4."
+  },
+  {
+   "libro": "2 Juan",
+   "trata": "Una breve carta sobre el amor y la verdad.",
+   "mensaje": "Caminar en amor y en verdad.",
+   "empezar": "Léela completa: es un capítulo."
+  },
+  {
+   "libro": "3 Juan",
+   "trata": "Una breve carta sobre la hospitalidad.",
+   "mensaje": "Apoyar a quienes sirven.",
+   "empezar": "Léela completa: es un capítulo.  51 Volver al índice"
+  },
+  {
+   "libro": "Judas",
+   "trata": "Una advertencia contra los falsos maestros.",
+   "mensaje": "Mantenerse firme en la fe.",
+   "empezar": "Léela completa: es un capítulo."
+  },
+  {
+   "libro": "Apocalipsis",
+   "trata": "Visiones llenas de simbolismo sobre el final de la historia.",
+   "mensaje": "El mal no tiene la última palabra.",
+   "empezar": "Caps. 21 y 22.  52 Volver al índice"
+  }
+ ],
+ "plan": [
+  [
+   "Día 1",
+   "Salmo 23 y Génesis 1"
+  ],
+  [
+   "Día 2",
+   "Lucas 1 y 2"
+  ],
+  [
+   "Día 3",
+   "Salmo 139 y Filipenses 1"
+  ],
+  [
+   "Día 4",
+   "Juan 1"
+  ],
+  [
+   "Día 5",
+   "Mateo 11:28-30 y Salmo 121"
+  ],
+  [
+   "Día 6",
+   "Lucas 15"
+  ],
+  [
+   "Día 7",
+   "Filipenses 4 y Salmo 100"
+  ]
+ ],
+ "plan_intro": "Cada día: lee, subraya una frase y anota una pregunta o una gratitud.",
+ "notas": "Notas sobre el texto\nTexto bíblico: Reina-Valera 1909, de dominio público. Se conserva su ortografía\noriginal (por eso aparece «á» o «fué») y algunas formas antiguas. Las frases de\nacompañamiento, las fichas de los libros, el diseño y la portada son obra original de\neste libro.\n"
+}

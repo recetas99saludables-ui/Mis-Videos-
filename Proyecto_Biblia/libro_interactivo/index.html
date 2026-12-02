@@ -1,0 +1,309 @@
+<meta charset="utf-8">
+<title>Quiero estudiar la Biblia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, tender: un libro devocional para momentos difíciles
+   IDEA una Biblia de bolsillo con cinta dorada: buscas cómo te sientes y se abre en la página justa
+   PICTURE el índice de las 42 emociones como botones, bajo una portada azul con cruz dorada
+   COLOUR marfil, tinta cálida, azul profundo, dorado y vino (la paleta del libro en PDF)
+   TYPE Cormorant Garamond para títulos + Crimson Pro para leer; Nunito Sans para controles
+   LAYOUT portada con buscador arriba; debajo las emociones por categoría; cada emoción es una vista larga de lectura */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFFCF5,#0F1729);--ink:light-dark(#26221D,#F1EADB);--muted:light-dark(#6B6257,#BFB5A0);
+--card:light-dark(#FFFFFF,#18243F);--soft:light-dark(#F6EFDF,#1E2D4D);--line:light-dark(#E6DCC6,#2E3F64);
+--azul:#1B2A4A;--azul2:#24375E;--oro:light-dark(#8E6B26,#E2C98C);--oroc:#E2C98C;--vino:light-dark(#8C1D2C,#F0A3AE);--crema:#FBF6EA;
+--serif:'Crimson Pro',Georgia,serif;--disp:'Cormorant Garamond',Georgia,serif;--sans:'Nunito Sans',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;height:auto}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--azul);color:var(--crema);border-bottom:1px solid #3a4c74}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--azul);z-index:6}
+.top .wrap{display:flex;align-items:center;gap:10px;padding-block:9px}
+.brand{font:600 19px var(--disp);text-decoration:none;display:flex;align-items:center;gap:8px;flex:1}
+.brand svg{width:14px;height:22px;flex:none}
+.top a.n{font:600 14px var(--sans);text-decoration:none;color:var(--oroc);padding:6px 4px}
+.hero{background:radial-gradient(120% 90% at 50% 0%,var(--azul2),#111B31);color:var(--crema);padding-block:34px 30px}
+.hero h1{font:600 clamp(34px,7vw,48px)/1.05 var(--disp);margin:0 0 6px;letter-spacing:-.01em}
+.hero p{margin:0 0 18px;color:#E6DCC6;max-width:56ch}
+form{display:flex;gap:8px}
+input[type=text]{flex:1;font:400 17px var(--sans);color:#26221D;background:#FFFCF5;border:1.5px solid var(--oroc);border-radius:14px;padding:13px 15px}
+.btn{font:700 15px var(--sans);background:var(--oroc);color:#1B2A4A;border:0;border-radius:14px;padding:0 18px;min-height:46px}
+.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{font:600 14px var(--sans);border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 13px;text-decoration:none;display:inline-block}
+.hero .chip{background:transparent;color:var(--crema);border-color:#6b7ea8}
+.chip:hover,.chip:focus-visible{border-color:var(--oro)}
+:focus-visible{outline:3px solid var(--oroc);outline-offset:2px}
+h2{font:600 28px/1.15 var(--disp);margin:34px 0 10px;color:var(--ink)}
+h3{font:600 21px/1.2 var(--disp);margin:0 0 2px}
+.cat{font:700 13px var(--sans);color:var(--oro);margin:24px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
+.emo{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font:600 16px/1.3 var(--sans)}
+.emo:hover{border-color:var(--oro)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:8px 0 40px}
+.tile{display:block;text-decoration:none;background:var(--azul);color:var(--crema);border-radius:14px;padding:16px}
+.tile b{display:block;font:600 21px var(--disp);color:var(--oroc)}
+.tile span{font-size:15px;color:#E6DCC6}
+.tile.v{background:#6E1726}
+.ehero{background:radial-gradient(120% 100% at 50% 0%,var(--azul2),#111B31);color:var(--crema);padding-block:26px 24px}
+.ehero .k{font:700 13px var(--sans);color:var(--oroc)}
+.ehero h1{font:600 clamp(36px,8vw,52px)/1.05 var(--disp);margin:2px 0 8px}
+.ehero p{margin:0 0 14px;font-style:italic;color:#E6DCC6}
+.found{font:600 15px var(--sans);color:var(--oroc);margin:0 0 6px}
+.play{font:700 14px var(--sans);display:inline-flex;align-items:center;gap:7px;border:1px solid var(--oroc);color:var(--oroc);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px}
+.play.dark{border-color:var(--oro);color:var(--oro)}
+.verse{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--oro);border-radius:6px 12px 12px 6px;padding:14px 16px;margin:0 0 12px}
+.ref{display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 13px var(--sans);color:var(--oro);margin:0 0 6px}
+.ref .play{padding:5px 11px;min-height:34px;font-size:13px}
+.txt{margin:0;font-size:19px;line-height:1.6}
+sup{font:700 11px var(--sans);color:var(--oro);margin:0 3px 0 4px}
+.easy{margin:10px 0 0;padding:9px 12px;background:var(--soft);border-radius:8px;font-style:italic;color:var(--ink)}
+.easy b{display:block;font:700 12px var(--sans);color:var(--oro);font-style:normal}
+.story{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 12px}
+.where{font:700 13px var(--sans);color:var(--oro);margin:0 0 6px}
+.story p{margin:0 0 8px}
+.learn{color:var(--vino);font-weight:600;margin:0!important}
+.pray{background:linear-gradient(#24375E,#1B2A4A);color:var(--crema);border-radius:16px;padding:20px;margin:0 0 12px}
+.pray .k{font:700 13px var(--sans);color:var(--oroc);display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.pray p{font:600 italic 21px/1.5 var(--disp);margin:0}
+.step{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-left:4px solid var(--oro);border-radius:6px 12px 12px 6px;padding:14px 16px;margin:0 0 12px}
+.step input{width:24px;height:24px;accent-color:#8E6B26;margin-top:3px;flex:none}
+.step b{display:block;font:700 13px var(--sans);color:var(--oro)}
+.take{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;align-items:center;margin:0 0 12px}
+.take img{border-radius:10px;border:1px solid var(--line);display:block}
+.take q{display:block;font:600 italic 21px/1.4 var(--disp);quotes:"“" "”"}
+.hint{font:400 14px var(--sans);color:var(--muted)}
+.next{background:var(--azul);color:var(--crema);border-radius:16px;padding:18px;margin:26px 0}
+.next .k{font:700 13px var(--sans);color:var(--oroc);margin:0 0 4px}
+.next a{color:var(--oroc)}
+.next .chip{background:transparent;color:var(--crema);border-color:#6b7ea8;margin:4px 4px 0 0}
+.buy{display:grid;gap:8px;background:var(--soft);border:1px solid var(--oro);border-radius:16px;padding:18px;margin:0 0 40px}
+.buy a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--vino);color:#fff;justify-self:start;padding:0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin:8px 0}
+.two div{border-radius:10px;padding:10px 12px;font-size:16px}
+.yes{background:light-dark(#EEF3EA,#1F3527)}.no{background:light-dark(#F7EBEA,#3A1D24)}
+.two b{display:block;font:700 12px var(--sans)}
+.fichas .card h3{color:var(--ink)}
+.fichas p{margin:4px 0}
+.fichas b{font-family:var(--sans);font-size:14px;color:var(--oro)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.gal a{display:block;text-decoration:none;font:600 13px var(--sans);text-align:center}
+.gal img{border-radius:10px;margin-bottom:4px;display:block}
+.care{background:light-dark(#FBF0EE,#3A1D24);border:1.5px solid var(--vino);border-radius:14px;padding:16px;margin:16px 0}
+.care p{margin:0 0 6px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:8px 0}
+dt{font-weight:600;color:var(--oro)}dd{margin:0}
+.plan label{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:18px}
+.plan input{width:24px;height:24px;accent-color:#8E6B26;flex:none}
+footer{font:400 14px var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-block:18px 40px;margin-top:20px}
+.back{display:inline-block;margin:18px 0 0;font:600 15px var(--sans);color:var(--oro)}
+@media(max-width:520px){.take{grid-template-columns:minmax(0,110px) minmax(0,1fr)}.txt{font-size:18px}.pray p{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){main>*{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio"><svg viewBox="0 0 14 22"><rect x="5.5" width="3" height="22" rx=".6" fill="#E2C98C"/><rect y="5.5" width="14" height="3" rx=".6" fill="#E2C98C"/></svg>Quiero estudiar la Biblia</a>
+  <a class="n" href="#inicio">Inicio</a><a class="n" href="#ayuda">Ayuda</a>
+</div></header>
+<main id="v"><div class="wrap"><p>Abriendo el libro…</p></div></main>
+<footer><div class="wrap">Texto bíblico: Reina-Valera 1909, de dominio público, con su ortografía original. Explicaciones, historias, oraciones y diseño: obra original de «Quiero estudiar la Biblia». Este libro acompaña; no sustituye la ayuda de un profesional de la salud, un médico o un abogado.</div></footer>
+
+<script>
+{
+// Enlace de compra del libro (dejar vacío para ocultar el botón)
+const COMPRA = '';
+const GLOS = [['á, é, ó','a, e, o (antes se acentuaban)'],['fué, dió','fue, dio'],['vosotros, os','ustedes'],['vuestro','de ustedes, su'],['Jehová','el nombre propio de Dios'],['caridad','amor'],['empero, mas','pero'],['presto','pronto, rápido'],['congojarse','angustiarse, preocuparse'],['aparejar','preparar'],['hase, hame','se ha, me ha'],['misericordia','amor compasivo que perdona'],['contrito','arrepentido, con el corazón roto'],['cayado','bastón del pastor'],['tribulación','sufrimiento, dificultad'],['flaqueza','debilidad'],['airarse','enojarse'],['ensalzar','levantar, honrar'],['gloriarse','sentirse orgulloso de algo'],['justo','persona recta'],['gentiles','los que no eran judíos'],['sazón','momento oportuno'],['endechar','llorar, lamentarse'],['allegar','juntar'],['enseñorearse','dominar, controlar'],['menester','necesario'],['Selah','pausa en un canto: detente y piensa']];
+const LINEAS = [['México','Línea de la Vida: 800 911 2000'],['Argentina','135 (CABA y GBA) o 0800 345 1435'],['Colombia','106 (Bogotá) o 192, opción 4'],['Chile','*4141'],['Perú','113, opción 5'],['España','024'],['Estados Unidos','988 (también en español)'],['Otro país','el número de emergencias local, como el 911']];
+const CRISIS = ['suicid','quitarme la vida','quiero morir','quiero morirme','no quiero vivir','matarme','acabar con mi vida','hacerme dano','no vale la pena vivir','terminar con mi vida','me quiero matar'];
+const RAPIDAS = ['duelo','ansiedad','soledad','pareja','desanimo','miedo'];
+const v = document.getElementById('v');
+let D = null, byId = {};
+const nz = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x !== undefined) n.textContent = x; return n; };
+const a = (href, c, x) => { const n = el('a', c, x); n.href = href; return n; };
+const wrap = (...kids) => { const w = el('div', 'wrap'); kids.forEach(k => k && w.appendChild(k)); return w; };
+const store = { get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set(k,x){ try { localStorage.setItem(k,x); } catch(e){} } };
+
+// ---- voz (lectura en voz alta del propio dispositivo)
+const TTS = 'speechSynthesis' in window;
+let voz = null, hablando = null;
+function elegirVoz(){ if (!TTS) return; const vs = speechSynthesis.getVoices().filter(x => /^es/i.test(x.lang));
+  voz = vs.find(x => /es[-_](MX|US|419|CO|AR)/i.test(x.lang)) || vs[0] || null; }
+if (TTS) { elegirVoz(); speechSynthesis.onvoiceschanged = elegirVoz; }
+function boton(texto, label, dark){
+  if (!TTS) return null;
+  const b = el('button', 'play' + (dark ? ' dark' : ''), '▶ ' + label); b.type = 'button';
+  b.addEventListener('click', () => {
+    if (hablando === b) { speechSynthesis.cancel(); return; }
+    try { speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(typeof texto === 'function' ? texto() : texto);
+      u.lang = voz ? voz.lang : 'es-MX'; if (voz) u.voice = voz; u.rate = 0.92;
+      const prev = hablando; if (prev) prev.textContent = prev.dataset.l;
+      b.dataset.l = '▶ ' + label; hablando = b; b.textContent = '■ Detener';
+      u.onend = u.onerror = () => { if (hablando === b) { b.textContent = b.dataset.l; hablando = null; } };
+      speechSynthesis.speak(u);
+    } catch(e) { b.textContent = 'Audio no disponible'; }
+  });
+  return b;
+}
+const leerPasaje = p => p.r.replace(/(\d+):(\d+)-(\d+)/, '$1, versículos $2 al $3').replace(/(\d+):(\d+)/, '$1, versículo $2') + '. ' + p.v.map(x => x[1]).join(' ');
+
+// ---- vistas
+function inicio(){
+  const h = el('section', 'hero');
+  const w = wrap(); h.appendChild(w);
+  w.appendChild(el('h1', '', '¿Cómo te sientes hoy?'));
+  w.appendChild(el('p', '', 'Escríbelo con tus palabras o elige una emoción. Te muestro qué dice la Biblia, qué significa en palabras sencillas, la historia de alguien que vivió lo mismo y una oración para hoy.'));
+  const f = el('form'); f.id = 'f'; f.autocomplete = 'off';
+  const q = el('input'); q.type = 'text'; q.id = 'q'; q.maxLength = 300; q.placeholder = 'Por ejemplo: se murió mi mamá'; q.setAttribute('aria-label', 'Cuéntame cómo te sientes');
+  const s = el('button', 'btn', 'Buscar'); s.type = 'submit';
+  f.append(q, s); w.appendChild(f);
+  f.addEventListener('submit', ev => { ev.preventDefault(); buscar(q.value); });
+  const r = el('div', 'quick'); RAPIDAS.forEach(i => r.appendChild(a('#e-' + i, 'chip', byId[i].t))); w.appendChild(r);
+  const m = wrap();
+  D.categorias.forEach(c => {
+    m.appendChild(el('p', 'cat', c));
+    const g = el('div', 'grid');
+    D.estados.filter(e => e.c === c).forEach(e => g.appendChild(a('#e-' + e.i, 'emo', e.t)));
+    m.appendChild(g);
+  });
+  m.appendChild(el('h2', '', 'Más en este libro'));
+  const t = el('div', 'tiles');
+  [['#acompanar','Cómo acompañar a alguien','Qué decir y qué evitar con quien sufre','v'],['#regalos','Tus regalos','42 fondos para el celular y tarjetas'],['#biblia','La Biblia en 5 minutos','Los 66 libros, uno por uno'],['#plan','Plan de 7 días','Para empezar a leer'],['#glosario','Palabras antiguas','Para leer la Reina-Valera sin trabarte'],['#ayuda','Ayuda inmediata','Si estás en peligro, llama ya','v']]
+    .forEach(([h2, b, s2, c]) => { const x = a(h2, 'tile' + (c ? ' v' : '')); x.append(el('b', '', b), el('span', '', s2)); t.appendChild(x); });
+  m.appendChild(t);
+  return [h, m];
+}
+
+function buscar(texto){
+  const t = nz(texto); if (!t) return;
+  if (CRISIS.some(k => t.includes(k))) { location.hash = 'ayuda'; return; }
+  const sc = D.estados.map(e => ({ e, s: e.k.map(nz).filter(Boolean).filter(k => (' ' + t + ' ').includes(' ' + k + ' ') || (k.length > 5 && t.includes(k))).length }))
+    .filter(x => x.s > 0).sort((a, b) => b.s - a.s);
+  if (!sc.length) { aviso = { texto, sin: true }; location.hash = 'inicio'; render(); return; }
+  aviso = { texto, alt: sc.slice(1, 4).map(x => x.e.i) };
+  if (location.hash === '#e-' + sc[0].e.i) render(); else location.hash = 'e-' + sc[0].e.i;
+}
+let aviso = null;
+
+function emocion(e){
+  const h = el('section', 'ehero'), w = wrap(); h.appendChild(w);
+  if (aviso && !aviso.sin) { w.appendChild(el('p', 'found', 'Escribiste: «' + aviso.texto + '». Esto es para ti:')); }
+  w.appendChild(el('div', 'k', e.c)); w.appendChild(el('h1', '', e.t)); w.appendChild(el('p', '', e.f));
+  const bt = boton(() => e.p.map(leerPasaje).join(' '), 'Escuchar todos los versículos'); if (bt) w.appendChild(bt);
+  const m = wrap();
+  if (aviso && aviso.alt && aviso.alt.length) { const r = el('p', 'hint', 'También podría ser: '); aviso.alt.forEach(i => { r.appendChild(a('#e-' + i, 'chip', byId[i].t)); r.appendChild(document.createTextNode(' ')); }); m.appendChild(r); }
+  aviso = null;
+  m.appendChild(el('h2', '', 'Versículos para hoy'));
+  e.p.forEach(p => {
+    const c = el('div', 'verse'), r = el('div', 'ref'); r.appendChild(el('span', '', p.r));
+    const b = boton(leerPasaje(p), 'Escuchar', true); if (b) r.appendChild(b); c.appendChild(r);
+    const tx = el('p', 'txt');
+    if (p.v.length === 1) tx.textContent = p.v[0][1];
+    else p.v.forEach(([n, t]) => { tx.appendChild(el('sup', '', String(n))); tx.appendChild(document.createTextNode(t + ' ')); });
+    c.appendChild(tx);
+    const ez = el('p', 'easy'); ez.appendChild(el('b', '', 'En palabras sencillas')); ez.appendChild(document.createTextNode(p.s)); c.appendChild(ez);
+    m.appendChild(c);
+  });
+  if (e.h.length) {
+    m.appendChild(el('h2', '', 'Lo que vivieron en la Biblia'));
+    m.appendChild(el('p', 'hint', 'Estudio profundo: personas que pasaron por lo mismo que tú.'));
+    e.h.forEach(s => { const c = el('div', 'story'); c.append(el('h3', '', s.t), el('p', 'where', 'Léelo en ' + s.r), el('p', '', s.h), el('p', 'learn', 'Lo que aprendemos: ' + s.a));
+      const b = boton(s.t + '. ' + s.h + ' Lo que aprendemos: ' + s.a, 'Escuchar la historia', true); if (b) c.appendChild(b); m.appendChild(c); });
+  }
+  m.appendChild(el('h2', '', 'Para hoy'));
+  const o = el('div', 'pray'), ok = el('div', 'k'); ok.appendChild(el('span', '', 'Una oración para hoy'));
+  const bo = boton(e.o, 'Orar en voz alta'); if (bo) ok.appendChild(bo);
+  o.append(ok, el('p', '', e.o)); m.appendChild(o);
+  const st = el('label', 'step'), cb = el('input'); cb.type = 'checkbox'; cb.id = 'paso-' + e.i; cb.checked = store.get('paso-' + e.i) === '1';
+  cb.addEventListener('change', () => store.set('paso-' + e.i, cb.checked ? '1' : '0'));
+  const sd = el('div'); sd.append(el('b', '', 'Un paso para hoy (márcalo cuando lo hagas)'), document.createTextNode(e.paso));
+  st.append(cb, sd); m.appendChild(st);
+  const tk = el('div', 'take'), im = el('img'); im.src = 'regalos/fondos/' + e.img; im.alt = 'Fondo de pantalla con ' + e.llevar.r; im.loading = 'lazy';
+  const td = el('div'); td.append(el('b', 'hint', 'El versículo para llevar contigo'), el('q', '', e.llevar.t), el('p', 'where', e.llevar.r), el('p', 'hint', 'Mantén presionada la imagen para guardarla como fondo de tu celular. La tarjeta para compartir está en Tus regalos.'));
+  tk.append(im, td); m.appendChild(tk);
+  const nx = el('div', 'next'); nx.appendChild(el('p', 'k', 'Quiero estudiar más'));
+  const est = el('p', ''); est.style.margin = '0 0 10px';
+  let pos = 0; const pat = new RegExp('(' + D.fichas.map(f => f.libro).concat(['Salmo']).sort((x, y) => y.length - x.length).join('|') + ')', 'g'); let mm;
+  while ((mm = pat.exec(e.e))) { est.appendChild(document.createTextNode(e.e.slice(pos, mm.index))); const lib = mm[1] === 'Salmo' ? 'Salmos' : mm[1];
+    est.appendChild(a('#libro-' + D.fichas.findIndex(f => f.libro === lib), '', mm[1])); pos = mm.index + mm[1].length; }
+  est.appendChild(document.createTextNode(e.e.slice(pos))); nx.appendChild(est);
+  nx.appendChild(el('p', 'k', 'También te puede ayudar'));
+  e.rel.forEach(i => nx.appendChild(a('#e-' + i, 'chip', byId[i].t)));
+  m.appendChild(nx);
+  if (COMPRA) { const bu = el('div', 'buy'); bu.append(el('h3', '', 'Lleva este libro siempre contigo'), el('p', 'hint', 'Las 42 emociones en PDF para leer sin internet, con los 42 fondos para el celular y las tarjetas para compartir.'), a(COMPRA, 'btn', 'Quiero mi libro')); m.appendChild(bu); }
+  m.appendChild(a('#inicio', 'back', '← Elegir otra emoción'));
+  return [h, m];
+}
+
+function pagina(titulo, sub, cuerpo){
+  const h = el('section', 'ehero'), w = wrap(); h.appendChild(w); w.appendChild(el('h1', '', titulo)); if (sub) w.appendChild(el('p', '', sub));
+  const m = wrap(); cuerpo(m); m.appendChild(a('#inicio', 'back', '← Volver al inicio')); return [h, m];
+}
+const vistas = {
+  acompanar: () => pagina('Cómo acompañar a alguien', 'Qué decir, qué evitar y qué versículo regalar a quien está sufriendo.', m => {
+    m.appendChild(el('p', '', 'No necesitas tener todas las respuestas. Jesús lloró con sus amigos antes de decir nada (Juan 11:35). Escuchar, quedarte y ayudar en lo concreto vale más que cualquier discurso.'));
+    D.acompanar.forEach(x => { const c = el('div', 'card'); c.append(el('h3', '', 'A alguien que ' + x.t), el('p', 'hint', x.intro));
+      const two = el('div', 'two'), y = el('div', 'yes'), n = el('div', 'no'); y.appendChild(el('b', '', 'Qué decir')); x.decir.forEach(d => y.appendChild(el('div', '', d)));
+      n.appendChild(el('b', '', 'Qué evitar')); x.evitar.forEach(d => n.appendChild(el('div', '', d))); two.append(y, n); c.appendChild(two);
+      const hc = el('p', ''); hc.append(el('b', '', 'Qué hacer: '), document.createTextNode(x.hacer)); c.appendChild(hc);
+      const ez = el('p', 'easy'); ez.append(el('b', '', 'Versículo para regalarle · ' + x.regalo.r), document.createTextNode(x.regalo.t)); c.appendChild(ez);
+      const lk = el('p', 'hint'); lk.append('Más pasajes en ', a('#e-' + x.estado, '', byId[x.estado].t)); c.appendChild(lk); m.appendChild(c); });
+  }),
+  regalos: () => pagina('Tus regalos', 'Un versículo para cada estado del corazón. Mantén presionada una imagen para guardarla.', m => {
+    m.appendChild(el('h2', '', 'Fondos para el celular'));
+    const g = el('div', 'gal'); D.estados.forEach(e => { const x = a('#e-' + e.i), im = el('img'); im.src = 'regalos/fondos/' + e.img; im.alt = e.llevar.r; im.loading = 'lazy'; x.append(im, e.t); g.appendChild(x); }); m.appendChild(g);
+    m.appendChild(el('h2', '', 'Tarjetas para compartir'));
+    const g2 = el('div', 'gal'); D.estados.forEach(e => { const x = a('#e-' + e.i), im = el('img'); im.src = 'regalos/tarjetas/' + e.img; im.alt = e.llevar.r; im.loading = 'lazy'; x.append(im, e.t); g2.appendChild(x); }); m.appendChild(g2);
+  }),
+  biblia: () => pagina('La Biblia en 5 minutos', 'Los 66 libros, uno por uno: de qué trata, su mensaje central y por dónde empezar.', m => {
+    const f = el('div', 'fichas');
+    D.fichas.forEach((x, k) => { if (k === 0 || x.libro === 'Mateo') f.appendChild(el('p', 'cat', k === 0 ? 'Antiguo Testamento' : 'Nuevo Testamento'));
+      const c = el('div', 'card'); c.id = 'libro-' + k; c.appendChild(el('h3', '', x.libro));
+      [['De qué trata: ', x.trata], ['Mensaje central: ', x.mensaje], ['Por dónde empezar: ', x.empezar]].forEach(([l, t]) => { const p = el('p'); p.append(el('b', '', l), document.createTextNode(t)); c.appendChild(p); });
+      f.appendChild(c); });
+    m.appendChild(f);
+  }),
+  plan: () => pagina('Plan de 7 días para empezar', D.plan_intro, m => {
+    const p = el('div', 'plan');
+    D.plan.forEach(([d, l]) => { const lb = el('label'), cb = el('input'); cb.type = 'checkbox'; cb.id = 'plan-' + d.replace(/\D/g, ''); cb.checked = store.get(cb.id) === '1';
+      cb.addEventListener('change', () => store.set(cb.id, cb.checked ? '1' : '0')); const s = el('span'); s.append(el('b', '', d + '. '), document.createTextNode(l)); lb.append(cb, s); p.appendChild(lb); });
+    m.appendChild(p);
+  }),
+  glosario: () => pagina('Palabras antiguas', 'La Reina-Valera 1909 usa un español de hace más de cien años. Con esta lista la entenderás sin problema.', m => {
+    const dl = el('dl'); GLOS.forEach(([x, y]) => dl.append(el('dt', '', x), el('dd', '', y))); m.appendChild(dl);
+  }),
+  ayuda: () => pagina('No estás solo', 'Lo que vives es serio y te importa a Dios y a quienes te rodean.', m => {
+    const c = el('div', 'care'); c.appendChild(el('p', '', 'Si estás en peligro o piensas en hacerte daño, llama ahora. Si puedes, avisa ya a alguien cercano para que se quede contigo. Pedir ayuda es un acto de valentía.'));
+    const dl = el('dl'); LINEAS.forEach(([x, y]) => dl.append(el('dt', '', x), el('dd', '', y))); c.appendChild(dl);
+    c.appendChild(el('p', 'hint', 'Los números pueden cambiar: si uno no responde, busca la línea de prevención del suicidio de tu país o llama a emergencias.')); m.appendChild(c);
+    const r = el('p'); r.append(a('#e-esperanza', 'chip', 'Pasajes para cuando no hay esperanza'), ' ', a('#e-desanimo', 'chip', 'Desánimo y tristeza profunda')); m.appendChild(r);
+  }),
+};
+
+function render(){
+  if (TTS) { speechSynthesis.cancel(); hablando = null; }
+  const h = location.hash.slice(1);
+  let partes;
+  if (h.startsWith('e-') && byId[h.slice(2)]) partes = emocion(byId[h.slice(2)]);
+  else if (h.startsWith('libro-')) { partes = vistas.biblia(); }
+  else if (vistas[h]) partes = vistas[h]();
+  else partes = inicio();
+  v.replaceChildren(...partes);
+  if (aviso && aviso.sin) { const w = v.querySelector('.hero .wrap'); const p = el('p', 'found', 'No estoy seguro de haberte entendido. Toca la emoción que más se parezca a lo que sientes.'); w.insertBefore(p, w.querySelector('.quick')); aviso = null; }
+  const objetivo = h.startsWith('libro-') && document.getElementById(h);
+  if (objetivo) objetivo.scrollIntoView(); else window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', render);
+fetch('libro.json').then(r => r.json()).then(j => { D = j; D.estados.forEach(e => byId[e.i] = e); render(); })
+  .catch(() => { v.replaceChildren(wrap(el('p', '', 'No se pudo abrir el libro. Revisa tu conexión y vuelve a cargar la página.'))); });
+}
+</script>
