@@ -1,0 +1,293 @@
+<title>Quiero estudiar la Biblia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Escribe cómo te sientes y abre los versículos que consuelan, explicados en palabras sencillas, con historias de la Biblia, una oración para hoy y audio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: página de venta de un libro devocional para personas que sufren
+   IDEA la funda de una Biblia de regalo: azul profundo, filo dorado, y dentro el libro abierto en tu emoción
+   PICTURE un celular mostrando el libro abierto en "Tristeza y duelo", con fondos de pantalla en abanico detrás
+   COLOUR azul noche y marfil en grandes campos, dorado como filo, vino solo para el llamado a la acción
+   TYPE Cormorant Garamond (títulos) + Crimson Pro (lectura) + Nunito Sans (botones y datos)
+   LAYOUT laptop: título a la izquierda y celular a la derecha; móvil: título, celular, botón */
+:root{--azul:#1B2A4A;--azul2:#24375E;--noche:#0F1729;--oro:#C9A55C;--oro2:#E2C98C;--oroo:#8E6B26;--vino:#8C1D2C;--vino2:#A3263A;--marfil:#FFFCF5;--crema:#F6EFDF;--tinta:#26221D;--gris:#6B6257;--linea:#E6DCC6;
+--serif:'Crimson Pro',Georgia,serif;--disp:'Cormorant Garamond',Georgia,serif;--sans:'Nunito Sans',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--marfil);color:var(--tinta);font:18px/1.6 var(--serif);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1120px;margin:0 auto}
+.narrow{max-width:760px;margin:0 auto}
+h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(34px,5vw,50px);line-height:1.08;margin-bottom:16px}
+h3{font-size:24px;line-height:1.15}
+p{margin:0 0 14px}
+.lead{font-size:clamp(19px,2.2vw,22px);color:var(--gris);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:800 18px var(--sans);text-decoration:none;color:#fff;background:linear-gradient(var(--vino2),var(--vino));border-radius:14px;padding:18px 30px;min-height:58px;box-shadow:0 6px 0 #5e1220;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #5e1220}
+.btn:focus-visible{outline:3px solid var(--oro2);outline-offset:3px}
+.trust{font:600 14px var(--sans);color:inherit;opacity:.85;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+/* hero */
+.hero{background:radial-gradient(90% 80% at 75% 20%,#2c4272 0%,var(--azul) 45%,var(--noche) 100%);color:#FBF6EA;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(40px,6vw,80px));border-bottom:3px solid var(--oro)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--disp);color:var(--oro2);margin-bottom:28px}
+.brand svg{width:16px;height:26px}
+.hero h1{font-size:clamp(40px,6.2vw,68px);line-height:1.02;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--oro2)}
+.hero .lead{color:#E6DCC6}
+.stage{position:relative;height:min(640px,128vw);max-height:640px}
+.fan{position:absolute;width:42%;border-radius:16px;box-shadow:0 20px 40px #0008;border:1px solid #ffffff22}
+.fan.a{left:0;top:12%;transform:rotate(-9deg)}
+.fan.b{right:0;top:8%;transform:rotate(8deg)}
+.phone{position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(300px,66%);aspect-ratio:9/19;background:#0b0f1a;border-radius:42px;padding:10px;box-shadow:0 30px 60px #000a,inset 0 0 0 2px #3a4c74}
+.screen{width:100%;height:100%;border-radius:33px;overflow:hidden;background:var(--marfil);color:var(--tinta);display:flex;flex-direction:column;font-size:12px;line-height:1.45}
+.notch{height:22px;background:var(--azul);position:relative}
+.notch::after{content:"";position:absolute;left:50%;top:6px;width:70px;height:16px;border-radius:9px;background:#0b0f1a;transform:translateX(-50%)}
+.s-top{background:var(--azul);color:#FBF6EA;padding:6px 14px 8px;font:700 12px var(--disp);display:flex;align-items:center;gap:6px}
+.s-hero{background:linear-gradient(var(--azul2),#111B31);color:#FBF6EA;padding:12px 14px 14px}
+.s-hero small{font:700 9px var(--sans);color:var(--oro2)}
+.s-hero b{display:block;font:700 25px/1.05 var(--disp);margin:2px 0 4px}
+.s-hero i{color:#E6DCC6;font-size:11px}
+.s-play{display:inline-block;margin-top:8px;font:700 9.5px var(--sans);color:var(--oro2);border:1px solid var(--oro2);border-radius:99px;padding:4px 9px}
+.s-body{padding:10px 12px;display:grid;gap:8px;overflow:hidden}
+.s-card{background:#fff;border:1px solid var(--linea);border-left:3px solid var(--oroo);border-radius:4px 9px 9px 4px;padding:8px 9px}
+.s-card small{display:flex;justify-content:space-between;font:700 9px var(--sans);color:var(--oroo)}
+.s-easy{background:var(--crema);border-radius:6px;padding:5px 7px;margin-top:5px;font-style:italic;font-size:10.5px}
+.s-pray{background:linear-gradient(var(--azul2),var(--azul));color:#FBF6EA;border-radius:10px;padding:9px 10px;font:600 italic 12.5px/1.4 var(--disp)}
+.s-pray small{display:block;font:700 8.5px var(--sans);font-style:normal;color:var(--oro2);margin-bottom:3px}
+/* dolor */
+.pain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:26px 0}
+.pain div{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:20px}
+.pain b{display:block;font:700 22px/1.2 var(--disp);margin-bottom:6px;color:var(--azul)}
+.pain p{margin:0;color:var(--gris);font-size:17px}
+.quote{font:600 italic clamp(24px,3.4vw,32px)/1.3 var(--disp);color:var(--azul);border-left:4px solid var(--oro);padding-left:20px;margin:10px 0 0}
+/* demo */
+.demo{background:var(--azul);color:#FBF6EA}
+.demo .lead{color:#E6DCC6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chip{font:700 16px var(--sans);color:#FBF6EA;background:transparent;border:1.5px solid #6b7ea8;border-radius:999px;padding:11px 18px;cursor:pointer;min-height:46px}
+.chip[aria-pressed=true]{background:var(--oro2);color:var(--azul);border-color:var(--oro2)}
+.chip:focus-visible{outline:3px solid var(--oro2);outline-offset:2px}
+.open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;background:var(--marfil);color:var(--tinta);border-radius:20px;padding:clamp(18px,3vw,30px);border:2px solid var(--oro)}
+.lbl{font:800 13px var(--sans);color:var(--oroo);margin:0 0 6px}
+.v{font-size:21px;line-height:1.5;margin:0 0 4px}
+.ref{font:700 14px var(--sans);color:var(--oroo)}
+.easy{background:var(--crema);border-radius:10px;padding:12px 14px;font-style:italic;margin-top:12px}
+.story{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px}
+.story h3{color:var(--azul)}
+.learn{color:var(--vino);font-weight:600;margin:0}
+.pray{grid-column:1/-1;background:linear-gradient(var(--azul2),var(--azul));color:#FBF6EA;border-radius:14px;padding:18px 20px;font:600 italic 22px/1.45 var(--disp);position:relative;max-height:150px;overflow:hidden}
+.pray::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(#1B2A4A00,var(--azul))}
+.pray .lbl{color:var(--oro2);font-style:normal}
+.more{grid-column:1/-1;font:700 15px var(--sans);color:var(--gris);margin:0}
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.step{border-top:3px solid var(--oro);padding-top:16px}
+.num{font:700 52px/1 var(--disp);color:var(--oro)}
+/* contenido */
+.inside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:26px}
+.it{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:18px}
+.it b{display:block;font:700 40px/1 var(--disp);color:var(--azul)}
+.it span{font:800 15px var(--sans);color:var(--tinta);display:block;margin:4px 0}
+.it p{font-size:16px;color:var(--gris);margin:0}
+/* regalos */
+.gifts{background:linear-gradient(var(--crema),var(--marfil))}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;scrollbar-width:thin}
+.rail img{flex:0 0 auto;width:min(200px,46vw);border-radius:16px;scroll-snap-align:start;box-shadow:0 10px 24px #1b2a4a33}
+.railnav{display:flex;gap:8px;justify-content:flex-end}
+.railnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--azul);background:#fff;color:var(--azul);font:700 20px var(--sans);cursor:pointer}
+/* para quién */
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.who div{border-radius:16px;padding:22px}
+.si{background:#EEF3EA}.no{background:#F7EBEA}
+.who ul{margin:8px 0 0;padding-left:20px}
+.who li{margin-bottom:6px}
+/* oferta */
+.offer{background:radial-gradient(90% 80% at 50% 0%,#2c4272,var(--azul) 50%,var(--noche));color:#FBF6EA;border-top:3px solid var(--oro)}
+.box{max-width:720px;margin:0 auto;background:var(--marfil);color:var(--tinta);border-radius:24px;padding:clamp(22px,4vw,40px);border:2px solid var(--oro);box-shadow:0 30px 60px #0007}
+.box h2{color:var(--azul);text-align:center}
+.stack{list-style:none;padding:0;margin:20px 0}
+.stack li{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--linea);font-size:18px}
+.stack li::before{content:"";flex:none;width:9px;height:9px;transform:rotate(45deg) translateY(-2px);background:var(--oro)}
+.price{text-align:center;margin:20px 0 8px}
+.price s{font:600 20px var(--sans);color:var(--gris)}
+.price b{display:block;font:800 clamp(44px,8vw,60px)/1 var(--sans);color:var(--azul)}
+.box .btn{width:100%}
+.box .trust{justify-content:center;color:var(--gris)}
+.guar{display:flex;gap:14px;align-items:center;background:var(--crema);border-radius:14px;padding:14px 16px;margin-top:18px;font-size:16px}
+.seal{flex:none;width:64px;height:64px;border-radius:50%;border:2px solid var(--oroo);display:grid;place-items:center;text-align:center;font:800 11px/1.1 var(--sans);color:var(--oroo)}
+.pend{font:600 14px var(--sans);color:var(--vino);text-align:center;margin-top:10px}
+/* faq */
+details{border-bottom:1px solid var(--linea);padding:16px 0}
+summary{cursor:pointer;font:700 22px var(--disp);color:var(--azul);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font:400 26px var(--sans);color:var(--oroo)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--gris)}
+.final{text-align:center}
+.final h2{max-width:20ch;margin-inline:auto}
+footer{background:var(--noche);color:#BFB5A0;font:400 14px/1.6 var(--sans)}
+footer p{max-width:80ch}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.stage{height:min(600px,150vw);margin-top:8px}.open{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.who{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.btn{width:100%}.fan{width:40%}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}html{scroll-behavior:auto}}
+</style>
+
+<section class="hero band"><div class="in">
+  <div>
+    <div class="brand"><svg viewBox="0 0 16 26"><rect x="6.3" width="3.4" height="26" rx=".7" fill="#E2C98C"/><rect y="6.5" width="16" height="3.4" rx=".7" fill="#E2C98C"/></svg>Quiero estudiar la Biblia</div>
+    <h1>Hay una palabra de Dios para <em>lo que sientes hoy</em></h1>
+    <p class="lead">Escribe cómo te sientes y el libro se abre en los versículos que consuelan, explicados en palabras sencillas, con la historia de alguien en la Biblia que vivió lo mismo y una oración para decir hoy.</p>
+    <a class="btn cta" href="#oferta">Quiero mi libro</a>
+    <div class="trust"><span>Acceso inmediato</span><span>Celular, tablet y computadora</span><span>Garantía de 7 días</span></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <img class="fan a" src="img/17_ansiedad.jpg" alt="">
+    <img class="fan b" src="img/04_soledad.jpg" alt="">
+    <div class="phone"><div class="screen">
+      <div class="notch"></div>
+      <div class="s-top">✝ Quiero estudiar la Biblia</div>
+      <div class="s-hero"><small>Dolor y pérdida</small><b>Tristeza y duelo</b><i>Tu dolor es real y no tienes que apurarlo.</i><br><span class="s-play">▶ Escuchar los versículos</span></div>
+      <div class="s-body">
+        <div class="s-card"><small><span>SALMO 34:18</span><span>▶</span></small>Cercano está Jehová á los quebrantados de corazón; Y salvará á los contritos de espíritu.<div class="s-easy">Cuando tienes el corazón roto, Dios no se aleja: se acerca.</div></div>
+        <div class="s-pray"><small>UNA ORACIÓN PARA HOY</small>Señor, me duele tanto esta ausencia. No te pido que me quites las lágrimas, sino que estés conmigo…</div>
+      </div>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>¿Te ha pasado?</h2>
+  <p class="lead">Quieres buscar a Dios en un momento difícil, pero la Biblia se siente enorme y lejana.</p>
+  <div class="pain">
+    <div><b>Abres la Biblia y no sabes dónde buscar</b><p>Son 66 libros y 1.189 capítulos. ¿Dónde habla de la ansiedad, del duelo, de la soledad?</p></div>
+    <div><b>Lees y no entiendes</b><p>Palabras como «empero», «congojarse» o «vosotros» hacen que dejes de leer al segundo versículo.</p></div>
+    <div><b>Sientes que tu dolor no cabe en un versículo suelto</b><p>Necesitas saber que alguien más pasó por lo mismo y salió adelante.</p></div>
+    <div><b>Quieres consolar a alguien y no encuentras las palabras</b><p>Tienes miedo de decir algo que lastime en lugar de ayudar.</p></div>
+  </div>
+  <p class="quote">No es falta de fe. Es que nadie te mostró dónde encontrar a Dios en tu momento.</p>
+</div></section>
+
+<section class="demo band" id="demo"><div class="in">
+  <h2>Pruébalo ahora: ¿cómo te sientes?</h2>
+  <p class="lead">Toca una emoción y mira un adelanto real de lo que encontrarás dentro del libro.</p>
+  <div class="chips" id="chips" role="group" aria-label="Elige una emoción"></div>
+  <div class="open" id="open" aria-live="polite"></div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Así de fácil funciona</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Escribe cómo te sientes</h3><p>Con tus palabras: «se murió mi mamá», «tengo ansiedad», «me dejó mi pareja». El libro te lleva a lo que necesitas.</p></div>
+    <div class="step"><div class="num">2</div><h3>Lee o escucha</h3><p>Versículos de la Reina-Valera explicados en palabras sencillas, con botón para escucharlos en voz alta.</p></div>
+    <div class="step"><div class="num">3</div><h3>Ora y da un paso</h3><p>Una oración para decir hoy, un paso práctico y el versículo para llevar contigo en tu celular.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--crema)"><div class="in">
+  <h2>Todo lo que hay dentro</h2>
+  <p class="lead">Un libro para volver cada vez que lo necesites, durante años.</p>
+  <div class="inside">
+    <div class="it"><b>42</b><span>estados del corazón</span><p>Del duelo a la gratitud: ansiedad, soledad, culpa, enojo, fracaso, decisiones, celos, alegría…</p></div>
+    <div class="it"><b>180</b><span>pasajes que consuelan</span><p>Elegidos para cada emoción, cada uno con su explicación «En palabras sencillas».</p></div>
+    <div class="it"><b>68</b><span>historias de la Biblia</span><p>Personas que vivieron lo mismo que tú y lo que aprendemos de ellas: Job, Elías, Rut, Pedro…</p></div>
+    <div class="it"><b>42</b><span>oraciones para hoy</span><p>Para cuando no sabes qué decirle a Dios. Con botón para orarlas en voz alta.</p></div>
+    <div class="it"><b>42</b><span>pasos prácticos</span><p>Una acción pequeña y concreta para vivir lo que leíste, que puedes marcar cuando la hagas.</p></div>
+    <div class="it"><b>10</b><span>guías para acompañar</span><p>Qué decir, qué evitar y qué versículo regalar a quien está sufriendo.</p></div>
+    <div class="it"><b>66</b><span>libros en 5 minutos</span><p>De qué trata cada libro de la Biblia y por dónde empezar a leerlo.</p></div>
+    <div class="it"><b>7</b><span>días de lectura</span><p>Un plan sencillo para empezar a leer la Biblia sin sentirte perdido.</p></div>
+  </div>
+</div></section>
+
+<section class="gifts band"><div class="in">
+  <h2>De regalo: 84 imágenes para tu celular</h2>
+  <p class="lead">42 fondos de pantalla y 42 tarjetas para compartir por WhatsApp, una por cada emoción. Cada vez que mires tu teléfono, recordarás la promesa de Dios.</p>
+  <div class="rail" id="rail">
+    <img src="img/01_duelo.jpg" alt="Fondo: Salmo 34:18" loading="lazy"><img src="img/17_ansiedad.jpg" alt="Fondo: 1 Pedro 5:7" loading="lazy"><img src="img/18_miedo.jpg" alt="Fondo: Isaías 41:10" loading="lazy"><img src="img/20_esperanza.jpg" alt="Fondo: Romanos 15:13" loading="lazy"><img src="img/29_paz.jpg" alt="Fondo: Juan 14:27" loading="lazy"><img src="img/07_pareja.jpg" alt="Fondo: Salmo 147:3" loading="lazy"><img src="img/34_dinero.jpg" alt="Fondo: Filipenses 4:19" loading="lazy"><img src="img/39_gratitud.jpg" alt="Fondo: 1 Tesalonicenses 5:18" loading="lazy"><img src="img/42_motivacion.jpg" alt="Fondo: Filipenses 4:13" loading="lazy"><img src="img/t_01_duelo.jpg" alt="Tarjeta: Salmo 34:18" loading="lazy"><img src="img/t_17_ansiedad.jpg" alt="Tarjeta: 1 Pedro 5:7" loading="lazy">
+  </div>
+  <div class="railnav"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Siguiente">›</button></div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>¿Es para ti?</h2>
+  <div class="who">
+    <div class="si"><h3>Sí, si…</h3><ul><li>Estás pasando por un momento difícil y quieres encontrar consuelo en Dios.</li><li>Quieres leer la Biblia pero no sabes por dónde empezar.</li><li>Te cuesta entender el lenguaje antiguo de la Reina-Valera.</li><li>Buscas un regalo con sentido para alguien que sufre.</li><li>Acompañas a otros en tu iglesia o tu familia.</li></ul></div>
+    <div class="no"><h3>No, si…</h3><ul><li>Buscas un estudio teológico académico.</li><li>Esperas que sustituya la ayuda de un médico o un psicólogo: este libro acompaña, no reemplaza esa ayuda.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="offer band" id="oferta"><div class="box">
+  <h2>Tu libro, hoy mismo</h2>
+  <ul class="stack">
+    <li>Libro interactivo: escribe cómo te sientes y escúchalo en voz alta</li>
+    <li>Guía completa en PDF de 135 páginas, con índice interactivo</li>
+    <li>42 emociones, 180 pasajes y 68 historias de la Biblia explicadas</li>
+    <li>42 oraciones y 42 pasos prácticos para cada día</li>
+    <li>Guía «Cómo acompañar a alguien que sufre»</li>
+    <li>La Biblia en 5 minutos, plan de 7 días y diccionario de palabras antiguas</li>
+    <li>Regalo: 42 fondos de pantalla y 42 tarjetas para compartir</li>
+  </ul>
+  <div class="price" id="price"></div>
+  <a class="btn cta" href="#oferta">Quiero mi libro ahora</a>
+  <div class="trust"><span>Pago seguro con Hotmart</span><span>Acceso inmediato a tu correo</span></div>
+  <p class="pend" id="pend" hidden>Falta el enlace de pago de Hotmart (constante HOTMART en el código).</p>
+  <div class="guar"><div class="seal">7 DÍAS<br>GARANTÍA</div><p style="margin:0">Si el libro no es para ti, Hotmart te devuelve tu dinero dentro de los 7 días posteriores a la compra. Sin preguntas.</p></div>
+</div></section>
+
+<section class="band"><div class="narrow">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Qué versión de la Biblia usa?</summary><p>La Reina-Valera 1909, una de las más conocidas en español. Cada pasaje trae su explicación en palabras sencillas y el libro incluye un diccionario de palabras antiguas.</p></details>
+  <details><summary>¿Cómo recibo el libro?</summary><p>Al completar tu compra, Hotmart te envía a tu correo el acceso al libro interactivo, la guía en PDF y los regalos.</p></details>
+  <details><summary>¿Funciona en mi celular?</summary><p>Sí. Funciona en celulares Android y iPhone, tablets y computadoras. Solo necesitas un navegador como Chrome o Safari.</p></details>
+  <details><summary>¿Cómo funciona el audio?</summary><p>Cada versículo, historia y oración tiene un botón ▶ que lo lee en voz alta con la voz en español de tu propio celular.</p></details>
+  <details><summary>¿Sirve para regalar?</summary><p>Sí. Es un regalo con sentido para alguien en duelo, enfermo o pasando un momento difícil, y trae una guía para acompañarle.</p></details>
+  <details><summary>¿Sustituye la ayuda profesional?</summary><p>No. Este libro acompaña tu fe, pero no reemplaza a un médico, un psicólogo o un abogado. Si estás en peligro, incluye una sección de ayuda inmediata con líneas de atención de varios países.</p></details>
+</div></section>
+
+<section class="band final" style="background:var(--crema)"><div class="in">
+  <h2>Hoy puede ser el día en que abras la Biblia y te sientas acompañado</h2>
+  <p class="lead" style="margin-inline:auto">42 emociones. Una palabra de Dios para cada una. Siempre en tu bolsillo.</p>
+  <a class="btn cta" href="#oferta">Quiero mi libro</a>
+</div></section>
+
+<footer class="band" style="padding-block:32px"><div class="in">
+  <p>Quiero estudiar la Biblia · Texto bíblico: Reina-Valera 1909, de dominio público. Explicaciones, historias, oraciones y diseño: obra original. Este producto acompaña y no sustituye la ayuda de un profesional de la salud.</p>
+  <p>Si estás en peligro o piensas en hacerte daño, llama ahora al número de emergencias de tu país.</p>
+</div></footer>
+
+<script>
+{
+// ====== CONFIGURA AQUÍ ======
+const HOTMART = '';          // tu enlace de pago de Hotmart, por ejemplo 'https://pay.hotmart.com/XXXXXXXX'
+const PRECIO = '';           // precio a mostrar, por ejemplo 'US$ 9.90'
+const PRECIO_ANTES = '';     // opcional: precio tachado, por ejemplo 'US$ 27'
+// ============================
+const DEMO = __DEMO__;
+const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x !== undefined) n.textContent = x; return n; };
+document.querySelectorAll('a.cta').forEach(a => { if (HOTMART) { a.href = HOTMART; a.rel = 'noopener'; } });
+if (!HOTMART) document.getElementById('pend').hidden = false;
+const pr = document.getElementById('price');
+if (PRECIO) { if (PRECIO_ANTES) pr.appendChild(el('s', '', PRECIO_ANTES)); pr.appendChild(el('b', '', PRECIO)); }
+const chips = document.getElementById('chips'), open = document.getElementById('open');
+function abrir(d){
+  chips.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.i === d.i));
+  const a = el('div'), b = el('div', 'story');
+  a.append(el('p', 'lbl', 'VERSÍCULO PARA HOY'), el('p', 'v', d.v), el('span', 'ref', d.r));
+  const e = el('div', 'easy'); e.append(el('p', 'lbl', 'EN PALABRAS SENCILLAS'), document.createTextNode(d.s)); a.appendChild(e);
+  b.append(el('p', 'lbl', 'LO QUE VIVIERON EN LA BIBLIA'), el('h3', '', d.ht), el('p', 'ref', 'Léelo en ' + d.hr), el('p', '', d.hh), el('p', 'learn', 'Lo que aprendemos: ' + d.ha));
+  const o = el('div', 'pray'); o.append(el('p', 'lbl', 'UNA ORACIÓN PARA HOY'), document.createTextNode(d.o));
+  open.replaceChildren(a, b, o, el('p', 'more', 'En el libro: ' + d.t.toLowerCase() + ' tiene más versículos, historias, un paso práctico, audio y su fondo para el celular.'));
+}
+DEMO.forEach((d, k) => { const c = el('button', 'chip', d.t); c.type = 'button'; c.dataset.i = d.i; c.addEventListener('click', () => abrir(d)); chips.appendChild(c); });
+abrir(DEMO[0]);
+const rail = document.getElementById('rail');
+const mover = s => rail.scrollBy({ left: s * rail.clientWidth * 0.8, behavior: 'smooth' });
+document.getElementById('prev').addEventListener('click', () => mover(-1));
+document.getElementById('next').addEventListener('click', () => mover(1));
+rail.addEventListener('keydown', ev => { if (ev.key === 'ArrowRight') mover(1); if (ev.key === 'ArrowLeft') mover(-1); });
+rail.tabIndex = 0;
+}
+</script>
