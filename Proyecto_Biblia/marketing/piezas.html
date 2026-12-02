@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:N;font-weight:700;src:url(fonts/nunito-sans-latin-700-normal.woff2)}
+@font-face{font-family:N;font-weight:800;src:url(fonts/nunito-sans-latin-800-normal.woff2)}
+@font-face{font-family:N;font-weight:900;src:url(fonts/nunito-sans-latin-900-normal.woff2)}
+@font-face{font-family:C;font-weight:700;src:url(fonts/cormorant-garamond-latin-700-normal.woff2)}
+@font-face{font-family:C;font-weight:700;font-style:italic;src:url(fonts/cormorant-garamond-latin-700-italic.woff2)}
+@font-face{font-family:C;font-weight:600;font-style:italic;src:url(fonts/cormorant-garamond-latin-600-italic.woff2)}
+:root{--azul:#1B2A4A;--azul2:#24375E;--vino:#8C1D2C;--vino2:#B02A40;--oro:#C9A55C;--oro2:#E2C98C;--oroo:#8E6B26;--crema:#FBF3E2;--marfil:#FFFCF5;--tinta:#1E1A16}
+*{box-sizing:border-box;margin:0}
+body{background:#888;font-family:N;padding:20px;display:grid;gap:20px;justify-content:start}
+.art{position:relative;overflow:hidden;background:
+  radial-gradient(60% 55% at 70% 38%,#fff7df 0%,#fbe9bf 30%,#f3dcae00 70%),
+  linear-gradient(160deg,#fffaf0 0%,#f8ecd2 55%,#efdcb8 100%)}
+.rays{position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 50%,#ffffff00 0deg 7deg,#fff6dc66 7deg 11deg);-webkit-mask:radial-gradient(closest-side,#000 0%,#0000 75%);mask:radial-gradient(closest-side,#000 0%,#0000 75%)}
+.bokeh{position:absolute;border-radius:50%;background:radial-gradient(#fff9e8,#fff9e800 70%)}
+.table{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#f4ead8,#e9dcc3);border-top:1px solid #fffaf0}
+/* dispositivos */
+.phone{position:absolute;background:#0d111c;border-radius:30px;padding:7px;box-shadow:0 26px 40px -12px #1b2a4a99,inset 0 0 0 1.5px #44557a}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:24px;display:block}
+.phone::after{content:"";position:absolute;top:13px;left:50%;width:30%;height:12px;border-radius:8px;background:#0d111c;transform:translateX(-50%)}
+.tablet{position:absolute;background:#111725;border-radius:22px;padding:10px;box-shadow:0 30px 44px -14px #1b2a4aaa,inset 0 0 0 1.5px #44557a}
+.tablet img{width:100%;height:100%;object-fit:cover;border-radius:13px;display:block}
+.wall{position:absolute;border-radius:12px;box-shadow:0 16px 26px -10px #1b2a4a88;border:2px solid #fff}
+.cross{display:inline-block;position:relative}
+.cross::before,.cross::after{content:"";position:absolute;background:currentColor;border-radius:1px}
+/* ===== PORTADA ===== */
+#portada{width:627px;height:627px}
+#portada .table{height:150px}
+.burst{position:absolute;left:62px;top:16px;width:150px;height:150px}
+.burst .sun{position:absolute;inset:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b8344a,var(--vino) 60%,#6e1424);display:grid;place-items:center;color:#fff;box-shadow:0 10px 20px -8px #8c1d2c99}
+.burst .sun b{font:900 64px/1 N;letter-spacing:-.03em;margin-top:-10px}
+.burst .sun span{position:absolute;bottom:22px;font:900 11.5px N;letter-spacing:.14em;color:var(--oro2)}
+.burst svg{position:absolute;inset:0}
+.t1{position:absolute;left:26px;top:170px;width:330px;font:900 51px/.95 N;letter-spacing:-.025em;color:var(--azul);text-transform:uppercase}
+.t1 .v{color:var(--vino);font-size:62px}
+.t1 .s{display:block;font:900 30px/1 N;color:var(--azul);letter-spacing:-.01em}
+.sub{position:absolute;left:28px;top:358px;width:300px;font:800 17px/1.25 N;color:#3b342b}
+.rule{position:absolute;left:28px;top:345px;width:290px;height:3px;background:linear-gradient(90deg,var(--oro),#c9a55c00)}
+.badge{position:absolute;left:22px;top:418px;width:118px;height:118px;border-radius:50%;background:var(--azul);border:3px dashed var(--oro2);outline:4px solid var(--azul);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(-8deg);box-shadow:0 12px 20px -8px #1b2a4a99}
+.badge b{display:block;font:900 32px/1 N}
+.badge span{display:block;font:900 12px/1.1 N;letter-spacing:.06em;color:var(--oro2)}
+.ribbon{position:absolute;left:14px;bottom:20px;width:345px;height:58px;background:var(--azul);color:#fff;display:flex;align-items:center;gap:12px;padding:0 18px;font:900 18px/1.05 N;clip-path:polygon(2% 8%,100% 0,97% 50%,100% 100%,0 92%,3% 50%)}
+.ribbon i{flex:none;width:34px;height:34px;border-radius:50%;border:2.5px solid var(--oro2);display:grid;place-items:center}
+.ribbon .gold{color:var(--oro2)}
+/* ===== BANNER ===== */
+#banner{width:836px;height:471px}
+#banner .table{height:96px}
+.pill{position:absolute;left:418px;top:22px;display:flex;align-items:center;gap:10px;background:linear-gradient(var(--vino2),var(--vino));color:#fff;border-radius:99px;padding:8px 18px 8px 9px;font:900 13.5px N;letter-spacing:.02em;box-shadow:0 6px 12px -6px #8c1d2c99}
+.pill i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--vino);display:grid;place-items:center;font:900 14px N;font-style:normal}
+.pill .sep{opacity:.6}
+.bt{position:absolute;left:408px;top:66px;width:410px;text-align:center;font:700 54px/.92 C;color:var(--azul);letter-spacing:-.01em}
+.bt em{display:block;font:700 italic 64px/.95 C;color:var(--vino)}
+.bt::after{content:"";display:block;width:170px;height:4px;margin:6px auto 0;background:linear-gradient(90deg,#c9a55c00,var(--oro),#c9a55c00)}
+.bs{position:absolute;left:418px;top:200px;width:390px;text-align:center;font:800 16.5px/1.3 N;color:#3b342b}
+.icons{position:absolute;left:418px;top:252px;width:392px;display:grid;grid-template-columns:repeat(4,1fr)}
+.ic{text-align:center;font:800 11.5px/1.15 N;color:var(--azul);padding:0 4px;border-right:1px solid #1b2a4a26}
+.ic:last-child{border:0}
+.ic .o{width:44px;height:44px;margin:0 auto 5px;border-radius:50%;background:var(--azul);display:grid;place-items:center;box-shadow:0 6px 10px -5px #1b2a4a88}
+.ic svg{width:24px;height:24px;fill:none;stroke:var(--oro2);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.incl{position:absolute;left:420px;top:338px;width:388px;height:46px;border-radius:12px;background:#ffffffcc;border:1.5px solid #c9a55c88;display:flex;align-items:center;justify-content:center;gap:8px;font:800 13.5px N;color:var(--azul)}
+.incl b{color:var(--vino);font-weight:900}
+.cta{position:absolute;left:420px;top:396px;width:388px;height:56px;border-radius:14px;background:linear-gradient(var(--vino2),var(--vino));box-shadow:0 5px 0 #5e1220,0 14px 20px -8px #8c1d2c88;color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;font:900 21px N;letter-spacing:.01em}
+.leaf{position:absolute;opacity:.9}
+</style></head><body>
+
+<!-- ======================= PORTADA (cuadrada) ======================= -->
+<div class="art" id="portada">
+  <div class="rays" style="left:-10%;top:-60%;width:160%;height:160%;inset:auto"></div>
+  <div class="bokeh" style="left:430px;top:40px;width:120px;height:120px"></div>
+  <div class="bokeh" style="left:360px;top:120px;width:60px;height:60px"></div>
+  <div class="bokeh" style="left:560px;top:180px;width:80px;height:80px"></div>
+  <div class="table"></div>
+  <!-- fondos de pantalla en abanico -->
+  <img class="wall" src="assets/17_ansiedad.jpg" style="left:362px;top:118px;width:104px;transform:rotate(-12deg)">
+  <img class="wall" src="assets/20_esperanza.jpg" style="left:528px;top:122px;width:100px;transform:rotate(11deg)">
+  <!-- tablet con la guía PDF -->
+  <div class="tablet" style="left:338px;top:270px;width:200px;height:300px;transform:rotate(-6deg)"><img src="assets/portada_pdf.png"></div>
+  <!-- celular con el libro interactivo -->
+  <div class="phone" style="left:448px;top:150px;width:170px;height:356px;transform:rotate(4deg)"><img src="assets/movil_duelo.png"></div>
+  <!-- sello 42 con rayos -->
+  <div class="burst">
+    <svg viewBox="0 0 150 150"><g stroke="#C9A55C" stroke-width="4" stroke-linecap="round">
+      <line x1="75" y1="2" x2="75" y2="13"/><line x1="129" y1="21" x2="121" y2="29"/><line x1="148" y1="75" x2="137" y2="75"/><line x1="21" y1="21" x2="29" y2="29"/><line x1="2" y1="75" x2="13" y2="75"/></g></svg>
+    <div class="sun"><b>42</b><span>EMOCIONES</span></div>
+  </div>
+  <div class="t1">Quiero estudiar<br><span class="v">la Biblia</span></div>
+  <div class="rule"></div>
+  <div class="sub">La palabra de Dios para lo que sientes hoy</div>
+  <div class="badge"><div><b>180</b><span>VERSÍCULOS<br>CON AUDIO</span></div></div>
+  <div class="ribbon"><i><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#E2C98C" stroke-width="2.6" stroke-linecap="round"><path d="M12 3v18M6 9h12"/></svg></i><span>Consuelo, fe y oración<br><span class="gold">para cada día</span></span></div>
+</div>
+
+<!-- ======================= BANNER (horizontal) ======================= -->
+<div class="art" id="banner">
+  <div class="rays" style="left:-35%;top:-55%;width:120%;height:170%;inset:auto"></div>
+  <div class="bokeh" style="left:40px;top:30px;width:140px;height:140px"></div>
+  <div class="bokeh" style="left:300px;top:20px;width:80px;height:80px"></div>
+  <div class="table"></div>
+  <img class="wall" src="assets/01_duelo.jpg" style="left:28px;top:96px;width:104px;transform:rotate(-14deg)">
+  <img class="wall" src="assets/29_paz.jpg" style="left:302px;top:82px;width:100px;transform:rotate(12deg)">
+  <div class="tablet" style="left:86px;top:120px;width:210px;height:312px;transform:rotate(-7deg)"><img src="assets/portada_pdf.png"></div>
+  <div class="phone" style="left:222px;top:48px;width:178px;height:372px;transform:rotate(5deg)"><img src="assets/movil_inicio.png"></div>
+  <!-- sello -->
+  <div class="burst" style="left:-6px;top:300px;width:120px;height:120px">
+    <div class="sun" style="inset:10px"><b style="font-size:46px;margin-top:-8px">42</b><span style="bottom:17px;font-size:9.5px">EMOCIONES</span></div>
+  </div>
+  <div class="pill"><i>✦</i>OFERTA DE LANZAMIENTO <span class="sep">|</span> EDICIÓN DIGITAL</div>
+  <div class="bt">Quiero estudiar <em>la Biblia</em></div>
+  <div class="bs">Escribe cómo te sientes y encuentra la palabra de Dios para tu momento</div>
+  <div class="icons">
+    <div class="ic"><div class="o"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div>42 emociones</div>
+    <div class="ic"><div class="o"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></div>Audio incluido</div>
+    <div class="ic"><div class="o"><svg viewBox="0 0 24 24"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M5 16a4 4 0 0 1 4-4h10"/></svg></div>68 historias bíblicas</div>
+    <div class="ic"><div class="o"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M12 9v11M3 9h18M12 9c-2-4-6-5-6-2s6 2 6 2zm0 0c2-4 6-5 6-2s-6 2-6 2z"/></svg></div>84 regalos</div>
+  </div>
+  <div class="incl">Libro interactivo <b>+</b> guía PDF <b>+</b> fondos para el celular</div>
+  <div class="cta">SÍ, QUIERO MI LIBRO <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+</div>
+</body></html>
