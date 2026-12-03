@@ -251,7 +251,7 @@ Después, toca tu estado en el #link(<indice>)[#underline("índice")] para ver l
     set text(fill: crema)
     text(font: titulo, size: 17pt, weight: 600, fill: oro-claro, "Ábrelo en tu celular y escúchalo")
     v(-4pt)
-    [Escanea el código o abre el #link("https://claude.ai/artifact/K5wQr9A8vcZECxE2ohW35b")[#underline("libro interactivo")]. Escribes lo que sientes y te muestra los versículos #text(weight: 600, fill: oro-claro, "con audio"), las historias, la oración y tus fondos para el celular.]
+    [Escanea el código o abre el #link("https://quiero-estudiar-la-biblia-libro.netlify.app")[#underline("libro interactivo")]. Escribes lo que sientes y te muestra los versículos #text(weight: 600, fill: oro-claro, "con audio"), las historias, la oración y tus fondos para el celular.]
   }))
 #pagebreak()
 #metadata("indice") <indice>

@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
 SAL = os.path.join(ROOT, 'salida')
 G = json.load(open(os.path.join(SAL, 'guia.json')))
-CHATBOT = 'https://claude.ai/artifact/K5wQr9A8vcZECxE2ohW35b'
+CHATBOT = 'https://quiero-estudiar-la-biblia-libro.netlify.app'
 
 def s(t): return '"' + t.replace('\\', '\\\\').replace('"', '\\"') + '"'
 def T(t): return '#' + s(t)
