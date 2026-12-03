@@ -5,7 +5,7 @@
   «En palabras sencillas», 68 historias («Lo que vivieron en la Biblia»), oración, paso práctico y versículo para llevar;
   Cómo acompañar a alguien, regalos, La Biblia en 5 minutos, plan de 7 días, palabras antiguas y ayuda inmediata.
 - `libro_interactivo/`: libro web (buscador por emoción, audio con la voz del celular, regalos). Publicado en
-  https://claude.ai/artifact/K5wQr9A8vcZECxE2ohW35b (privado hasta compartirlo). Enlace de compra: constante `COMPRA` en index.html.
+  https://quiero-estudiar-la-biblia-libro.netlify.app (Netlify, sitio público; el QR y el enlace de la guía apuntan aquí). Enlace de compra: constante `COMPRA` en index.html.
 - `salida/regalos/`: 42 fondos de celular (1080×1920) y 42 tarjetas (1080×1080).
 - Regenerar: `python3 codigo/guia_datos.py` → `python3 codigo/tarjetas.py` → `python3 codigo/guia.py`.
   Contenido editable en `codigo/contenido_*.py`. Texto bíblico: `fuentes/rv1909/SpaRV.json` (dominio público).
