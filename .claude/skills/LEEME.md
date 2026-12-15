@@ -25,7 +25,8 @@ Avisos:
 | Skill | Para qué | Agente que la usa |
 |---|---|---|
 | espia-competencia-infoproductos | Analizar la competencia y sacar ideas de reels | `.claude/agents/espia-competencia.md` |
+| arquitecto-oferta-hotmart | Diseñar la oferta en Hotmart (precio, bonus, garantía, order bump, upsell) | `.claude/agents/arquitecto-oferta.md` |
 | guionista-reels-infoproductos | Escribir guiones de reels para vender infoproductos | `.claude/agents/guionista-reels.md` |
 | video-promo-motion | Editar el vídeo promo vertical con motion graphics | `.claude/agents/editor-promo.md` |
 
-Flujo obligatorio, uno detrás de otro y pidiendo autorización en cada paso: espia-competencia → guionista-reels → editor-promo (ver `CLAUDE.md`).
+Flujo obligatorio, uno detrás de otro y pidiendo autorización en cada paso: espia-competencia → arquitecto-oferta → guionista-reels → editor-promo (ver `CLAUDE.md`).

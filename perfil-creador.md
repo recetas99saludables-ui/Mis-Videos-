@@ -1,6 +1,50 @@
 # Perfil del creador
 
-> Lo que pongas aquí manda sobre todo lo demás. **Estado: BORRADOR.** Lo marcado como *(propuesto)* lo he deducido del bruto `DJI_20260930202212_0041_D.MP4` y de la conversación; lo marcado como *(pendiente)* solo lo puedes decidir tú. Corrige encima sin miedo.
+> Lo que pongas aquí manda sobre todo lo demás. Lo marcado *(pendiente)* solo lo puedes decidir tú; corrige encima sin miedo.
+> **Parte 1** manda para reels, ventas e infoproductos (agentes espia-competencia, arquitecto-oferta, guionista-reels, editor-promo).
+> **Parte 2** es el perfil de edición de vídeos largos (vlog y tutoriales) y solo la usan `editor-video` y `planificador-video`.
+
+# PARTE 1 · Negocio de infoproductos
+
+## Negocio
+- Marca / cuenta: **recetas99saludables** *(confirmar nombre público y @ de cada red)*
+- Plataforma de venta: **Hotmart**
+- Redes: Instagram, TikTok, YouTube Shorts y Facebook *(confirmar cuáles usas de verdad)*
+- Objetivo: vender infoproductos con reels orgánicos y, cuando haya ganadores, con anuncios
+- Idioma: español *(pendiente: ¿público de España, Latinoamérica o ambos? Cambia precios, moneda y garantía)*
+
+## Productos
+| Producto | Nicho | Formato | Precio | Estado | Carpeta |
+|---|---|---|---|---|---|
+| Recetas Saludables para Congelar (100 recetas) | cocina saludable / organización | ebook | *(pendiente)* | vídeo promo v2 hecho | `Proyecto_100_Recetas_Congelar/` |
+| Quiero estudiar la Biblia (guía por emociones) | fe / crecimiento personal | guía PDF interactiva 135 págs. + libro web + 42 fondos y 42 tarjetas de regalo | *(pendiente)* | publicado en Netlify | `Proyecto_Biblia/` |
+| Biblia completa «Palabra de Dios para ti» | fe | PDF 1.102 págs. | *(pendiente)* | maquetado | `Proyecto_Biblia/` |
+
+Para cada producto, rellena cuando puedas: enlace de Hotmart, garantía, bonus actuales, ventas del último mes.
+
+## Cliente ideal *(propuesto, confírmalo)*
+- **Recetas**: personas con poco tiempo que quieren comer sano sin cocinar cada día. Les duele improvisar, pedir comida y tirar alimentos. Desean dejar la semana resuelta en una tarde.
+- **Biblia**: personas creyentes, o que buscan consuelo, que quieren leer la Biblia y no saben por dónde empezar. Les duele sentirse perdidas ante un texto largo y antiguo. Desean encontrar el pasaje justo para lo que sienten hoy.
+
+## Tono de marca
+- Cercano, claro y cálido; frases cortas. Nada de promesas de salud, peso ni dinero garantizados. En los productos de fe, respeto y sin presión.
+
+## Estilo visual de los reels (editor-promo)
+- 9:16 (1080×1920, 30 fps) y versión 4:5 para el feed.
+- Fuente Inter Display; vidrio esmerilado, entradas con spring y desenfoque.
+- Colores por bloque: gancho #FF9F0A · educación #30D158 · dolor #FF453A · CTA #1E9E45. Fondo claro #F5F5F7.
+- Subtítulos palabra por palabra en una franja (y≈1440). Zona segura: nada importante por encima de y=200 ni a la derecha (x>940) entre y=880 y y=1500.
+- Sonidos: `recursos/sfx/`. Música sintetizada (sin derechos de terceros).
+
+## Embudo actual *(pendiente)*
+- ¿Cómo llega la gente a comprar? (link en la bio, palabra clave por mensaje privado, regalo gratis, email…)
+- ¿Tienes lista de emails o automatización de mensajes (ManyChat u otra)?
+
+## Nunca quiero
+- Testimonios inventados, cifras falsas, cuentas atrás falsas, ni usar vídeos o textos de otros tal cual.
+- *(añade lo tuyo)*
+
+# PARTE 2 · Edición de vídeos largos (solo editor-video y planificador-video)
 
 ## Canal
 - Nombre: *(pendiente)* — en el vídeo el protagonista se llama **Mario**
