@@ -19,3 +19,13 @@ Avisos:
 - media-use (HyperFrames) envía estadísticas de uso anónimas. Para desactivarlo: `export DO_NOT_TRACK=1` en tu terminal.
 - video-use necesita una clave de ElevenLabs para transcribir.
 - Las funciones de voz de media-use usan APIs de HeyGen o Gemini solo si les das clave.
+
+## Skills propias (del creador)
+
+| Skill | Para qué | Agente que la usa |
+|---|---|---|
+| espia-competencia-infoproductos | Analizar la competencia y sacar ideas de reels | `.claude/agents/espia-competencia.md` |
+| guionista-reels-infoproductos | Escribir guiones de reels para vender infoproductos | `.claude/agents/guionista-reels.md` |
+| video-promo-motion | Editar el vídeo promo vertical con motion graphics | `.claude/agents/editor-promo.md` |
+
+Flujo habitual: espia-competencia → guionista-reels → editor-promo.
