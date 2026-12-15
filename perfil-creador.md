@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|
 | Recetas Saludables para Congelar (100 recetas) | cocina saludable / organización | ebook | 9,99 USD | en la web (creamosdigital.es/congelar) · vídeo promo v2 hecho | `Proyecto_100_Recetas_Congelar/` |
 | 330 Recetas Airfryer | cocina saludable / airfryer | ebook | 9,99 USD | en la web (creamosdigital.es/airfryer) | *(sin carpeta aún)* |
-| Kidinero | educación financiera infantil | app + 40 episodios y libritos | 9,99 USD *(confirmar)* | en la web (creamosdigital.es/kidinero) | *(sin carpeta aún)* |
+| Kidinero | educación financiera infantil | app + 40 episodios y libritos | 9,99 USD | **en lanzamiento** (0 ventas, 1-2 reels en sus redes) · creamosdigital.es/kidinero | *(sin carpeta aún)* |
 | Quiero estudiar la Biblia (guía por emociones) | fe / crecimiento personal | guía PDF interactiva 135 págs. + libro web + 42 fondos y 42 tarjetas de regalo | 9,99 USD | **en desarrollo: falta pulirla** antes de venderla (aún no está en creamosdigital.es); libro web de prueba en Netlify | `Proyecto_Biblia/` |
 | Biblia completa «Palabra de Dios para ti» | fe | PDF 1.102 págs. | 9,99 USD | **en desarrollo** (maquetado, falta pulir) | `Proyecto_Biblia/` |
 
@@ -45,8 +45,8 @@ Para cada producto, rellena cuando puedas: enlace de Hotmart, garantía, bonus a
 - Sonidos: `recursos/sfx/`. Música sintetizada (sin derechos de terceros).
 
 ## Embudo actual
-- **Orgánico:** campaña de **1 reel diario**, programado con **Metricool** (conectado). Semana del 21 de diciembre de 2026: 7 reels ya programados.
-- **Pago:** campaña activa en **Meta Ads** (Facebook e Instagram).
+- **Orgánico:** campaña de **1 reel diario**, programado con **Metricool** (conectado). Semana del 21 de diciembre de 2026: 7 reels ya programados, **todos de los recetarios** (no de Kidinero).
+- **Pago:** campaña activa en **Meta Ads** (Facebook e Instagram), **la gestiona otra persona**; la web tiene el **píxel de Meta**.
 - **Recorrido de compra:** reel o anuncio → **página de ventas propia** → **checkout de Hotmart**.
 - Web: **www.creamosdigital.es** → página de cada producto (/congelar, /airfryer, /kidinero) → checkout de Hotmart
 - La web ofrece: acceso inmediato, pago único, garantía de 15 días, 9 bonos de regalo en los recetarios. **Aún no tiene testimonios de clientes.**
