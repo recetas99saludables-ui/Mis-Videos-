@@ -28,4 +28,4 @@ Avisos:
 | guionista-reels-infoproductos | Escribir guiones de reels para vender infoproductos | `.claude/agents/guionista-reels.md` |
 | video-promo-motion | Editar el vídeo promo vertical con motion graphics | `.claude/agents/editor-promo.md` |
 
-Flujo habitual: espia-competencia → guionista-reels → editor-promo.
+Flujo obligatorio, uno detrás de otro y pidiendo autorización en cada paso: espia-competencia → guionista-reels → editor-promo (ver `CLAUDE.md`).
