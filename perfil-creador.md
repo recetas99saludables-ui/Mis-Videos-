@@ -7,18 +7,26 @@
 # PARTE 1 · Negocio de infoproductos
 
 ## Negocio
-- Marca / cuenta: **recetas99saludables** *(confirmar nombre público y @ de cada red)*
+- Marca: **Creamos Digital** (www.creamosdigital.es) · Instagram **@creamosdigital.es** · GitHub: recetas99saludables
+- Persona detrás: **Christian Badillo Q.**
+- Promesa de la marca: menos tiempo en la cocina y más vida en familia
+- También vende servicios a marcas (infoproductos, redes y vídeos) por mensaje de Instagram
 - Plataforma de venta: **Hotmart**
 - Redes: Instagram, TikTok, YouTube Shorts y Facebook *(confirmar cuáles usas de verdad)*
 - Objetivo: vender infoproductos con reels orgánicos y, cuando haya ganadores, con anuncios
-- Idioma: español *(pendiente: ¿público de España, Latinoamérica o ambos? Cambia precios, moneda y garantía)*
+- Idioma: español
+- Mercados: **toda Europa, Latinoamérica y Estados Unidos** (público hispanohablante)
+- Moneda: **dólares (USD)**
+- Garantía: **mínimo 15 días**, porque se vende en Europa (Hotmart permite 15, 21 o 30)
 
 ## Productos
 | Producto | Nicho | Formato | Precio | Estado | Carpeta |
 |---|---|---|---|---|---|
-| Recetas Saludables para Congelar (100 recetas) | cocina saludable / organización | ebook | *(pendiente)* | vídeo promo v2 hecho | `Proyecto_100_Recetas_Congelar/` |
-| Quiero estudiar la Biblia (guía por emociones) | fe / crecimiento personal | guía PDF interactiva 135 págs. + libro web + 42 fondos y 42 tarjetas de regalo | *(pendiente)* | publicado en Netlify | `Proyecto_Biblia/` |
-| Biblia completa «Palabra de Dios para ti» | fe | PDF 1.102 págs. | *(pendiente)* | maquetado | `Proyecto_Biblia/` |
+| Recetas Saludables para Congelar (100 recetas) | cocina saludable / organización | ebook | 9,99 USD | en la web (creamosdigital.es/congelar) · vídeo promo v2 hecho | `Proyecto_100_Recetas_Congelar/` |
+| 330 Recetas Airfryer | cocina saludable / airfryer | ebook | 9,99 USD | en la web (creamosdigital.es/airfryer) | *(sin carpeta aún)* |
+| Kidinero | educación financiera infantil | app + 40 episodios y libritos | 9,99 USD *(confirmar)* | en la web (creamosdigital.es/kidinero) | *(sin carpeta aún)* |
+| Quiero estudiar la Biblia (guía por emociones) | fe / crecimiento personal | guía PDF interactiva 135 págs. + libro web + 42 fondos y 42 tarjetas de regalo | 9,99 USD | **en desarrollo: falta pulirla** antes de venderla (aún no está en creamosdigital.es); libro web de prueba en Netlify | `Proyecto_Biblia/` |
+| Biblia completa «Palabra de Dios para ti» | fe | PDF 1.102 págs. | 9,99 USD | **en desarrollo** (maquetado, falta pulir) | `Proyecto_Biblia/` |
 
 Para cada producto, rellena cuando puedas: enlace de Hotmart, garantía, bonus actuales, ventas del último mes.
 
@@ -36,9 +44,13 @@ Para cada producto, rellena cuando puedas: enlace de Hotmart, garantía, bonus a
 - Subtítulos palabra por palabra en una franja (y≈1440). Zona segura: nada importante por encima de y=200 ni a la derecha (x>940) entre y=880 y y=1500.
 - Sonidos: `recursos/sfx/`. Música sintetizada (sin derechos de terceros).
 
-## Embudo actual *(pendiente)*
-- ¿Cómo llega la gente a comprar? (link en la bio, palabra clave por mensaje privado, regalo gratis, email…)
-- ¿Tienes lista de emails o automatización de mensajes (ManyChat u otra)?
+## Embudo actual
+- **Orgánico:** campaña de **1 reel diario**, programado con **Metricool** (conectado). Semana del 21 de diciembre de 2026: 7 reels ya programados.
+- **Pago:** campaña activa en **Meta Ads** (Facebook e Instagram).
+- **Recorrido de compra:** reel o anuncio → **página de ventas propia** → **checkout de Hotmart**.
+- Web: **www.creamosdigital.es** → página de cada producto (/congelar, /airfryer, /kidinero) → checkout de Hotmart
+- La web ofrece: acceso inmediato, pago único, garantía de 15 días, 9 bonos de regalo en los recetarios. **Aún no tiene testimonios de clientes.**
+- *(pendiente)* ¿Tienes lista de emails o automatización de mensajes (ManyChat u otra)?
 
 ## Nunca quiero
 - Testimonios inventados, cifras falsas, cuentas atrás falsas, ni usar vídeos o textos de otros tal cual.
