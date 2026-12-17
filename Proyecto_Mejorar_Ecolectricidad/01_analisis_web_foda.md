@@ -15,7 +15,7 @@ Señales de poca visibilidad:
 
 ## Problemas detectados
 - Ninguna opinión de clientes. La página «Nosotros» dice «testimonios de decenas de clientes» pero no enseña ninguno.
-- No aparece el número de empresa instaladora autorizada.
+- No queda claro quién firma los boletines. (Aclarado: Ecolectricidad aún no es empresa instaladora autorizada; el creador es técnico autorizado y firma los boletines. Hay que decirlo así y no prometer «empresa autorizada».)
 - No hay precios, ni siquiera orientativos.
 - No hay fotos reales de trabajos ni del equipo (la foto de «Nosotros» es de una persona con traje).
 - Solo 2 páginas de servicio y cortas (unas 400-600 palabras). No hay páginas por municipio, ni blog, ni versión en catalán.
@@ -50,7 +50,7 @@ Señales de poca visibilidad:
 - Cada vez más respuestas directas de Google o de la IA, sin clic a la web.
 
 ## Plan propuesto (por prioridad)
-1. **Esta semana:** corregir faltas, enlace roto y aviso de cookies; quitar los vídeos de fondo; poner el número de autorización.
+1. **Esta semana:** corregir faltas, enlace roto y aviso de cookies; quitar los vídeos de fondo; explicar que el técnico autorizado firma los boletines.
 2. **Medir:** abrir Google Search Console (gratis) y Google Analytics.
 3. **Google Business:** crear o completar la ficha y pedir reseñas a los clientes de este año.
 4. **Web nueva:** una página por servicio con precios orientativos y preguntas frecuentes, páginas por municipio, fotos reales y opiniones.
